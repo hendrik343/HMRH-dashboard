@@ -494,9 +494,11 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
       <button class="mbtn" onclick="setMonth('abr',this)">ABR 2026</button>
       <button class="mbtn" onclick="setMonth('mai',this)">MAI 2026</button>
       <button class="mbtn" onclick="setMonth('jun',this)">JUN 2026</button>
-      <button class="mbtn active" onclick="setMonth('jul',this)">JUL 2026</button>
+      <button class="mbtn" onclick="setMonth('jul',this)">JUL 2026</button>
+      <button class="mbtn" onclick="setMonth('nov26',this)">NOV 2026</button>
+      <button class="mbtn active" onclick="setMonth('dez26',this)">DEZ 2026</button>
     </div>
-    <div class="period-pill" id="period-pill">Ago 2025 → Jul 2026</div>
+    <div class="period-pill" id="period-pill">Ago 2025 → Dez 2026</div>
     <div class="theme-toggle" aria-label="Modo de visualização">
       <button class="theme-btn active" id="darkModeBtn" type="button" onclick="setTheme('dark')">Dark</button>
       <button class="theme-btn" id="lightModeBtn" type="button" onclick="setTheme('light')">Normal</button>
@@ -554,7 +556,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
 
     <!-- HSE Issues — Mai 2026 -->
     <div class="topics-panel">
-      <div class="topics-title" id="topics-title">Situações HSE Identificadas · Jul 2026</div>
+      <div class="topics-title" id="topics-title">Situações HSE Identificadas · Dez 2026</div>
 
 <!--
   upload-form-snippet.html
@@ -751,7 +753,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
 <div class="charts-row">
   <div class="chart-card">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--lime);box-shadow:0 0 10px var(--lime)"></div><span id="cw-title">Trabalhadores — Ago 2025 → Jul 2026</span></div>
+      <div class="ctitle"><div class="cdot" style="background:var(--lime);box-shadow:0 0 10px var(--lime)"></div><span id="cw-title">Trabalhadores — Ago 2025 → Dez 2026</span></div>
     </div>
     <div class="chart-body"><canvas id="cW"></canvas></div>
   </div>
@@ -851,7 +853,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
   <div class="wf-cal-card">
     <div class="ch">
       <div class="ctitle"><div class="cdot" style="background:var(--lime);box-shadow:0 0 8px var(--lime)"></div>Presença & Verificações HSE</div>
-      <div style="font-size:9px;font-family:'JetBrains Mono',monospace;color:var(--muted)" id="cal-mes">Jul 2026</div>
+      <div style="font-size:9px;font-family:'JetBrains Mono',monospace;color:var(--muted)" id="cal-mes">Dez 2026</div>
     </div>
     <div class="wf-cal-inner">
       <div class="cal-grid-header">
@@ -1097,7 +1099,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
         <div>
           <span class="hp-docs-kicker">Documentação HSE — Luena</span>
           <h3>Repositório de Documentos · HMRL</h3>
-          <p>22 documentos editáveis · modelos DOCX activos · raiz Google Drive ligada · Mai 2026 integrado.</p>
+          <p>25 documentos editáveis · modelos DOCX activos · raiz Google Drive ligada · Mai e Dez 2026 integrados.</p>
         </div>
         <a class="hp-drive" href="https://drive.google.com/drive/folders/17bNbVIvwVU3MJgD-a9chatwR94L-tNbs" target="_blank" rel="noopener">Google Drive ↗</a>
       </header>
@@ -1108,6 +1110,9 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
         <button class="hp-action" type="button" onclick="alert('Extracção para Google Drive: arquivar documentos finais na raiz HMRL ligada.');return false;">Extrair</button>
       </div>
       <div class="hp-docs-list">
+        <a class="hp-doc" href="./documentos-dezembro/HMRL_Relatorio_Mensal_HSE_043_2026-12_Rev-01.docx" download><span class="hp-doc-type hp-doc-type--doc">DOC</span><span class="hp-doc-name">Relatório Mensal HSE Nº 043 · Dezembro 2026</span><span class="hp-doc-src">DOCX</span></a>
+        <a class="hp-doc" href="./documentos-dezembro/HMRL_Checklist_RM_043_2026-12_Rev-01.xlsx" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Checklist RM HSE Nº 043 · Dezembro 2026</span><span class="hp-doc-src">XLSX</span></a>
+        <a class="hp-doc" href="./documentos-dezembro/HMRL_Quadro_de_Sinistralidade_RM_043_2026-12.xlsx" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Quadro de Sinistralidade RM Nº 043 · Dezembro 2026</span><span class="hp-doc-src">XLSX</span></a>
         <a class="hp-doc" href="./documentos-maio/HMRL_Relatorio_Mensal_HSE_036_2026-05_Rev-01.docx" download><span class="hp-doc-type hp-doc-type--doc">DOC</span><span class="hp-doc-name">Relatório Mensal HSE Nº 036 · Maio 2026</span><span class="hp-doc-src">DOCX</span></a>
         <a class="hp-doc" href="./documentos-maio/HMRL_Checklist_RM_036_2026-05.xlsm" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Checklist RM HSE Nº 036 · Maio 2026</span><span class="hp-doc-src">XLSM</span></a>
         <a class="hp-doc" href="./documentos-maio/HMRL_Quadro_de_Sinistralidade_RM_036_2026-05.xlsx" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Quadro de Sinistralidade RM Nº 036 · Maio 2026</span><span class="hp-doc-src">XLSX</span></a>
@@ -1175,20 +1180,20 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
 
 <script>
 /* ══ DATA ══ */
-const MONTHS = ['ago','set','out','nov','dez','jan','fev','mar','abr','mai','jun','jul'];
+const MONTHS = ['ago','set','out','nov','dez','jan','fev','mar','abr','mai','jun','jul','nov26','dez26'];
 
 const M_LABEL = {
   ago:'AGO 2025', set:'SET 2025', out:'OUT 2025', nov:'NOV 2025',
   dez:'DEZ 2025', jan:'JAN 2026', fev:'FEV 2026', mar:'MAR 2026', abr:'ABR 2026', mai:'MAI 2026',
-  jun:'JUN 2026', jul:'JUL 2026'
+  jun:'JUN 2026', jul:'JUL 2026', nov26:'NOV 2026', dez26:'DEZ 2026'
 };
 const M_ABR = {
   ago:'Ago', set:'Set', out:'Out', nov:'Nov',
-  dez:'Dez', jan:'Jan', fev:'Fev', mar:'Mar', abr:'Abr', mai:'Mai', jun:'Jun', jul:'Jul'
+  dez:'Dez', jan:'Jan', fev:'Fev', mar:'Mar', abr:'Abr', mai:'Mai', jun:'Jun', jul:'Jul', nov26:'Nov', dez26:'Dez'
 };
 const M_YEAR = {
   ago:'2025', set:'2025', out:'2025', nov:'2025',
-  dez:'2025', jan:'2026', fev:'2026', mar:'2026', abr:'2026', mai:'2026', jun:'2026', jul:'2026'
+  dez:'2025', jan:'2026', fev:'2026', mar:'2026', abr:'2026', mai:'2026', jun:'2026', jul:'2026', nov26:'2026', dez26:'2026'
 };
 
 /* Real data from HMRL files:
@@ -1217,17 +1222,27 @@ const DATA = {
   jul: {w:10,  ch:87.88,t:0,   p:0, f:0,   i:0, acc:0, agua:15, gas:340,  elec:0, h:2160, hAc:628776,
         cls:'EXCELENTE', rsu:2, rsuAc:133.1, aguaAc:2097.45, gasAc:98386, acumRepetido:true,
         accAc:2, dpAc:3, inc:0.69, ifq:3.19, ig:0.00, idur:1.50, adv:0, advAc:0},
+  /* null = sem dados (mostra "—", nunca zero).
+     nov 2026: nenhum relatório mensal encontrado (RM040 a RM042).
+     dez 2026 = RM043 Rev.01: efectivo, horas, checklist e consumos não apurados;
+     acumulados do último registo disponível, conforme indicado no próprio relatório. */
+  nov26: {w:null, ch:null, t:null, p:null, f:null, i:null, acc:null, agua:null, gas:null, elec:null, h:null, dp:null, semDados:true},
+  dez26: {w:null, ch:null, t:0, p:0, f:30, i:0, acc:0, agua:null, gas:null, elec:null, elecNA:true, h:null, dp:0,
+          hAc:632880, hAcNota:'Acumulado até Set 2026', cls:'NÃO APURADO', rsuAc:136.1, aguaAc:2097.45, gasAc:98386, acumNota:'Até Ago 2026', indNota:'Acum. até Set 2026',
+          accAc:2, dpAc:3, inc:0.68, ifq:3.16, ig:0.00, idur:1.50, adv:0, advAc:69},
 };
 
-let currMonth = 'jul';
+let currMonth = 'dez26';
 
 /* ══ HELPERS ══ */
 function fmt(n){
+  if(n === null || n === undefined) return '—';
   n = Math.round(n);
   return n >= 1000 ? n.toLocaleString('pt-PT') : String(n);
 }
-function pf(v){ return Number.isInteger(v) ? v.toFixed(0) + '%' : v.toFixed(2).replace(/0$/,'') + '%'; }
-function prevMonth(m){ const idx = MONTHS.indexOf(m); return idx > 0 ? MONTHS[idx-1] : null; }
+function pf(v){ return (v === null || v === undefined) ? '—' : Number.isInteger(v) ? v.toFixed(0) + '%' : v.toFixed(2).replace(/0$/,'') + '%'; }
+/* Compara com o último mês que tem dados (salta os meses sem relatório). */
+function prevMonth(m){ let i = MONTHS.indexOf(m) - 1; while(i >= 0 && DATA[MONTHS[i]].semDados) i--; return i >= 0 ? MONTHS[i] : null; }
 
 /* ══ UI UPDATE ══ */
 function setMonth(m, btn){
@@ -1244,7 +1259,7 @@ function updatePill(){
 }
 
 function delta(curr, prev, isChk){
-  if(prev === null) return '<span class="flat">—</span>';
+  if(prev === null || prev === undefined || curr === null || curr === undefined) return '<span class="flat">Sem dados</span>';
   const d = curr - prev;
   const sign = d > 0 ? '▲' : d < 0 ? '▼' : '—';
   const cls = d > 0 ? (isChk ? 'up' : 'up') : d < 0 ? 'dn' : 'flat';
@@ -1262,7 +1277,7 @@ function renderKPIs(){
   document.getElementById('kwd').innerHTML = pd ? delta(d.w, pd.w, false) + ' vs ' + M_ABR[p] : '<span class="flat">Período inicial</span>';
 
   document.getElementById('kt').textContent = fmt(d.t);
-  document.getElementById('ktd').innerHTML = d.t === 0 ? '<span class="up">✓ N/A este mês</span>' : (pd ? delta(d.t, pd.t, false) + ' vs ' + M_ABR[p] : '');
+  document.getElementById('ktd').innerHTML = d.t === null ? '<span class="flat">Sem dados</span>' : (d.t === 0 && currMonth === 'dez26') ? '<span class="flat">Sem testes no mês</span>' : d.t === 0 ? '<span class="up">✓ N/A este mês</span>' : (pd ? delta(d.t, pd.t, false) + ' vs ' + M_ABR[p] : '');
 
   document.getElementById('kc').textContent = pf(d.ch);
   const chkClass = d.ch >= 98 ? 'up' : d.ch >= 85 ? 'flat' : 'dn';
@@ -1273,10 +1288,10 @@ function renderKPIs(){
   document.getElementById('kfd').innerHTML = pd ? delta(d.f, pd.f, false) + ' vs ' + M_ABR[p] : '';
 
   document.getElementById('ki').textContent = fmt(d.i);
-  document.getElementById('kid').innerHTML = d.i === 0 ? '<span class="up">✓ Zero incidentes</span>' : `<span class="dn">▲ ${d.i} incidente(s)</span>`;
+  document.getElementById('kid').innerHTML = d.i === null ? '<span class="flat">Sem dados</span>' : d.i === 0 ? '<span class="up">✓ Zero incidentes</span>' : `<span class="dn">▲ ${d.i} incidente(s)</span>`;
 
   document.getElementById('kp').textContent = fmt(d.p);
-  document.getElementById('kpd').innerHTML = d.p === 0 ? '<span class="up">✓ 100% Negativos</span>' : `<span class="dn">▲ ${d.p} positivo(s)</span>`;
+  document.getElementById('kpd').innerHTML = d.p === null ? '<span class="flat">Sem dados</span>' : (d.t === 0 && currMonth === 'dez26') ? '<span class="flat">Sem testes no mês</span>' : d.p === 0 ? '<span class="up">✓ 100% Negativos</span>' : `<span class="dn">▲ ${d.p} positivo(s)</span>`;
 
   /* Site panel */
   document.getElementById('sc-w').textContent = fmt(d.w);
@@ -1294,14 +1309,15 @@ function renderKPIs(){
   document.getElementById('mb-p').textContent = fmt(d.p);
   document.getElementById('mb-acc').textContent = fmt(d.acc);
   document.getElementById('mb-i').textContent = fmt(d.i);
-  document.getElementById('mb-agua').textContent = d.agua.toLocaleString('pt-PT');
-  document.getElementById('mb-gas').textContent = d.gas.toLocaleString('pt-PT');
-  document.getElementById('mb-elec').textContent = d.elec.toLocaleString('pt-PT');
-  document.getElementById('mb-h').textContent = d.h.toLocaleString('pt-PT');
+  document.getElementById('mb-agua').textContent = nd(d.agua,0,2);
+  document.getElementById('mb-gas').textContent = nd(d.gas,0,2);
+  document.getElementById('mb-elec').textContent = d.elecNA ? 'N/A' : nd(d.elec,0,2);
+  document.getElementById('mb-h').textContent = nd(d.h,0,2);
 
   /* Footer */
   document.getElementById('footer-status').textContent =
-    '✓ Atualizado · ' + M_LABEL[currMonth] + ' · 0 Acidentes Mortais';
+    d.semDados ? '◐ ' + M_LABEL[currMonth] + ' · sem dados disponíveis'
+               : '✓ Atualizado · ' + M_LABEL[currMonth] + ' · 0 Acidentes Mortais';
 }
 
 function renderSSTTable(){
@@ -1332,7 +1348,7 @@ function renderSSTTable(){
     const cv = r.pct ? pf(r.curr) : fmt(r.curr);
     const pv = r.prev !== undefined && r.prev !== null ? (r.pct ? pf(r.prev) : fmt(r.prev)) : '—';
     let varHtml = '—';
-    if(r.prev !== undefined && r.prev !== null){
+    if(r.prev !== undefined && r.prev !== null && r.curr !== null && r.curr !== undefined){
       const diff = r.curr - r.prev;
       const sign = diff > 0 ? '▲' : diff < 0 ? '▼' : '—';
       const cls  = diff > 0 ? (r.lbl.includes('Acidente')||r.lbl.includes('Positivo')||r.lbl.includes('Ambientais') ? 'badge dn' : 'badge up') : diff < 0 ? (r.lbl.includes('Acidente')||r.lbl.includes('Positivo')||r.lbl.includes('Ambientais') ? 'badge up' : 'badge dn') : 'badge flat';
@@ -1345,7 +1361,7 @@ function renderSSTTable(){
 
 
 /* ══ DETALHE MENSAL — situações, empresas, resíduos, sinistralidade ══
-   mai 2026 = RM036 Rev.01 · jun 2026 = RM037 Rev.01 · jul 2026 = RM038 Rev.01.
+   mai 2026 = RM036 Rev.01 · jun 2026 = RM037 Rev.01 · jul 2026 = RM038 Rev.01 · dez 2026 = RM043 Rev.01.
    Meses sem relatório carregado mostram aviso — não repetem o mês anterior. */
 const MES_DETALHE = {
   mai: {
@@ -1420,6 +1436,42 @@ const MES_DETALHE = {
     ],
     empresas: [['VAMED','Gestora do Projecto',10,'57,255,20'],['MINDENACVP','Segurança das instalações (inerência)',0,'0,245,255']],
     residuos: [['RSU',2,'kg',133.1,'var(--green)','0,255,159','Contentor municipal','flat']]
+  },
+  nov26: {
+    situacoes: [
+      {estado:'unresolved', nome:'📄 Novembro 2026 — sem relatório mensal disponível', tag:'Sem dados',
+       meta:['Nov 2026','Os indicadores ficam em branco: não significam zero',{txt:'A completar quando houver relatório',cor:'var(--amber)'}]}
+    ],
+    empresas: [], semEfectivo:'Sem dados no período', residuos: []
+  },
+  dez26: {
+    situacoes: [
+      {estado:'resolved', nome:'🎓 Indução — 2 acções / 24 participantes', tag:'Realizada',
+       meta:['Dez 2026','Belo Empreendimentos',{txt:'1.080 min',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'🛡 Formação da Segurança Patrimonial — código de conduta', tag:'1 acção',
+       meta:['Dez 2026','6 participantes',{txt:'270 min',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'🦺 Segurança e Saúde do Trabalho — 0 acidentes no mês', tag:'Sem ocorrências',
+       meta:['Dez 2026','0 dias perdidos',{txt:'0 incidentes ambientais · 0 reclamações',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'✅ Advertências — 0 no mês', tag:'Sem ocorrências',
+       meta:['Dez 2026','Acumulado: 69 (último registo: Mar 2026)',{txt:'0 retiradas no mês',cor:'var(--green)'}]},
+      {estado:'unresolved', nome:'👷 Efectivo e horas trabalhadas', tag:'Sem dados no período',
+       meta:['Dez 2026','Último registo: média de 9 trabalhadores VAMED (Set 2026)',{txt:'Total não apurado',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'📋 Checklist HSE — resultado não apurado', tag:'Não apurado',
+       meta:['Dez 2026','4 itens com informação: 1.12 e 1.24 conformes · 1.21 e 1.27 não conformes',{txt:'Último resultado: 87,88% (Ago 2026)',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'🍺 Controlo de alcoolemia — 0 testes no mês', tag:'Não conforme',
+       meta:['Checklist item 1.21','Acumulado: 3.522 testes · 225 positivos (6,39%)',{txt:'Último acumulado: Mar 2026',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'🤝 Interacção com a comunidade', tag:'Não conforme',
+       meta:['Checklist item 1.27',{txt:'Sem actividade no período',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'♻ Consumos e resíduos do mês', tag:'Sem dados no período',
+       meta:['Água, gasóleo e resíduos por apurar','Energia da rede pública: não aplicável',{txt:'Acumulados até Ago 2026',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'🧯 Simulacro — não realizado no período', tag:'Sem simulacro no mês',
+       meta:['Último com registo encontrado: 06/06/2025',{txt:'Planear o próximo simulacro',cor:'var(--amber)'}]}
+    ],
+    empresas: [['VAMED','Gestor do Projecto',null,'57,255,20','Sem dados no período'],
+               ['Belo Empreendimentos','Subempreiteiro',null,'255,208,0','24 com indução em Dezembro'],
+               ['Segurança patrimonial','Vigilância da obra',null,'191,95,255','6 com formação em Dezembro'],
+               ['MINDENACVP','Segurança das instalações',null,'0,245,255','Sem dados no período']],
+    semEfectivo:'Total não apurado', residuos: []
   }
 };
 
@@ -1443,11 +1495,12 @@ function renderMes(){
   setTxt('sin-mini-title', M_LABEL[m] + ' — Sinistralidade');
   setTxt('sin-mini-acc', fmt(d.acc));
   setTxt('sin-mini-dp', d.dp === undefined ? '0' : fmt(d.dp));
+  const vazio = !!(det && det.semEfectivo);
   setTxt('kv-horas', d.hAc ? nd(d.hAc) : nd(d.h));
-  setTxt('kd-horas', d.hAc ? '▲ Acumulado do Quadro de Sinistralidade' : '▲ Horas do mês — sem acumulado publicado');
+  setTxt('kd-horas', d.semDados ? 'Sem dados no período' : d.hAcNota ? d.hAcNota : d.hAc ? '▲ Acumulado do Quadro de Sinistralidade' : '▲ Horas do mês — sem acumulado publicado');
   /* Onde o relatório publica a classificação, é essa que vale — não o limiar do dashboard. */
-  setTxt('kv-chkcls', d.cls || (d.ch >= 98 ? 'EXCELENTE' : d.ch >= 84 ? 'SATISFATÓRIO' : 'MEDIANO'));
-  setTxt('kd-chkcls', pf(d.ch) + ' — ' + rot);
+  setTxt('kv-chkcls', d.ch === null && !d.cls ? '—' : d.cls || (d.ch >= 98 ? 'EXCELENTE' : d.ch >= 84 ? 'SATISFATÓRIO' : 'MEDIANO'));
+  setTxt('kd-chkcls', (d.ch === null ? 'Sem resultado' : pf(d.ch)) + ' — ' + rot);
 
   const lista = document.getElementById('topics-list');
   if(lista){
@@ -1482,9 +1535,9 @@ function renderMes(){
 
   const emps = det ? det.empresas : [['VAMED','Gestão do Projecto',d.w,'57,255,20']];
   const total = emps.reduce(function(a,e){ return a + e[2]; }, 0);
-  setTxt('kv-efet', fmt(total || d.w));
-  setTxt('kd-efet', emps.length + (emps.length === 1 ? ' empresa no estaleiro' : ' empresas / subcontratadas'));
-  setTxt('donut-sub', fmt(total || d.w) + ' total · ' + rot);
+  setTxt('kv-efet', vazio ? '—' : fmt(total || d.w));
+  setTxt('kd-efet', vazio ? det.semEfectivo : emps.length + (emps.length === 1 ? ' empresa no estaleiro' : ' empresas / subcontratadas'));
+  setTxt('donut-sub', (vazio ? det.semEfectivo : fmt(total || d.w) + ' total') + ' · ' + rot);
 
   const eb = document.getElementById('emp-body');
   if(eb){
@@ -1494,12 +1547,12 @@ function renderMes(){
         + '<td style="text-align:right;color:' + (e[2] ? 'var(--txt)' : 'var(--muted)') + '">' + (e[2] || '—') + '</td>'
         + '<td style="text-align:right">' + (e[2]
             ? '<span class="badge up">' + (total ? (e[2]/total*100).toFixed(1).replace('.',',') : '0,0') + '%</span>'
-            : '<span class="badge flat">Registo sem efectivo</span>') + '</td></tr>';
+            : '<span class="badge flat">' + esc(e[4] || 'Registo sem efectivo') + '</span>') + '</td></tr>';
     }).join('')
     + '<tr style="background:rgba(57,255,20,.04)">'
     + '<td colspan="2" style="font-weight:800;color:var(--lime);font-family:\'JetBrains Mono\',monospace;font-size:10px;letter-spacing:.5px">TOTAL</td>'
-    + '<td style="text-align:right;font-weight:800;color:var(--lime);font-size:14px">' + total + '</td>'
-    + '<td style="text-align:right"><span class="badge" style="background:rgba(57,255,20,.12);color:var(--lime);border:1px solid rgba(57,255,20,.3)">100%</span></td></tr>';
+    + '<td style="text-align:right;font-weight:800;color:var(--lime);font-size:14px">' + (vazio ? '—' : total) + '</td>'
+    + '<td style="text-align:right"><span class="badge" style="background:rgba(57,255,20,.12);color:var(--lime);border:1px solid rgba(57,255,20,.3)">' + (vazio ? esc(det.semEfectivo) : '100%') + '</span></td></tr>';
   }
 
   if(window.donutChart){
@@ -1516,27 +1569,28 @@ function renderMes(){
       return '<tr><td>' + nome + '</td><td style="color:' + cor + ';font-weight:700">' + valor + '</td>'
         + '<td><span class="badge ' + tipo + '">' + badge + '</span></td></tr>';
     };
-    const zero = function(v){ return v === 0 ? 'zero' : 'up'; };
-    const acumBadge = d.acumRepetido ? 'Acum. por confirmar' : 'Acumulado';
+    const semD = d.semDados ? 'Sem dados' : 'Sem publicação', indB = d.indNota || 'Acumulado';
+    const zero = function(v){ return v == null ? 'flat' : v === 0 ? 'zero' : 'up'; };
+    const acumBadge = d.semDados ? 'Sem dados' : d.acumNota ? d.acumNota : d.acumRepetido ? 'Acum. por confirmar' : 'Acumulado';
     sb.innerHTML =
-      linha('Trabalhadores', fmt(d.w), 'var(--lime)', rot, 'up')
-      + linha('Horas Trabalhadas (mês)', nd(d.h), 'var(--cyan)', 'Mês', 'flat')
-      + linha('Horas Trabalhadas (acum.)', nd(d.hAc), 'var(--cyan)', d.hAc ? 'Acumulado' : 'Sem publicação', d.hAc ? 'flat' : 'flat')
-      + linha('Acidentes Mortais', '0', 'var(--green)', 'ZERO', 'zero')
-      + linha('Acidentes Não Mortais (mês)', fmt(d.acc), 'var(--green)', 'ZERO', zero(d.acc))
+      linha('Trabalhadores', fmt(d.w), 'var(--lime)', d.w === null ? 'Sem dados' : rot, d.w === null ? 'flat' : 'up')
+      + linha('Horas Trabalhadas (mês)', nd(d.h), 'var(--cyan)', d.h === null ? 'Sem dados' : 'Mês', 'flat')
+      + linha('Horas Trabalhadas (acum.)', nd(d.hAc), 'var(--cyan)', d.hAc ? (d.hAcNota ? 'Até Set 2026' : 'Acumulado') : semD, 'flat')
+      + linha('Acidentes Mortais', d.semDados ? '—' : '0', 'var(--green)', d.semDados ? 'Sem dados' : 'ZERO', d.semDados ? 'flat' : 'zero')
+      + linha('Acidentes Não Mortais (mês)', fmt(d.acc), 'var(--green)', d.acc === null ? 'Sem dados' : 'ZERO', zero(d.acc))
       + linha('Acidentes Não Mortais (acum.)', d.accAc === undefined ? '—' : fmt(d.accAc), 'var(--amber)',
-              d.accAc ? 'Jun–Jul 2024' : 'Sem publicação', 'flat')
+              d.accAc ? 'Jun–Jul 2024' : semD, 'flat')
       + linha('Dias Perdidos (acum.)', d.dpAc === undefined ? '—' : fmt(d.dpAc), 'var(--amber)',
-              d.dpAc ? 'Jun–Jul 2024' : 'Sem publicação', 'flat')
-      + linha('Índice de Incidência', nd(d.inc, 2, 4), 'var(--muted)', d.inc === undefined ? 'Sem publicação' : 'Acumulado', 'flat')
-      + linha('Índice de Frequência', nd(d.ifq, 2, 4), 'var(--muted)', d.ifq === undefined ? 'Sem publicação' : 'Acumulado', 'flat')
-      + linha('Índice de Gravidade', nd(d.ig, 2, 6), 'var(--muted)', d.ig === undefined ? 'Sem publicação' : 'Acumulado', 'flat')
-      + linha('Índice de Duração', nd(d.idur, 2), 'var(--muted)', d.idur === undefined ? 'Sem publicação' : 'Acumulado', 'flat')
+              d.dpAc ? 'Jun–Jul 2024' : semD, 'flat')
+      + linha('Índice de Incidência', nd(d.inc, 2, 4), 'var(--muted)', d.inc === undefined ? semD : indB, 'flat')
+      + linha('Índice de Frequência', nd(d.ifq, 2, 4), 'var(--muted)', d.ifq === undefined ? semD : indB, 'flat')
+      + linha('Índice de Gravidade', nd(d.ig, 2, 6), 'var(--muted)', d.ig === undefined ? semD : indB, 'flat')
+      + linha('Índice de Duração', nd(d.idur, 2), 'var(--muted)', d.idur === undefined ? semD : indB, 'flat')
       + linha('Água (acum.)', d.aguaAc === undefined ? '—' : nd(d.aguaAc, 2) + ' m³', 'var(--cyan)', acumBadge, d.acumRepetido ? 'dn' : 'flat')
       + linha('Gasóleo (acum.)', d.gasAc === undefined ? '—' : nd(d.gasAc) + ' L', 'var(--orange)', acumBadge, d.acumRepetido ? 'dn' : 'flat')
-      + linha('RSU (acum.)', d.rsuAc === undefined ? '—' : nd(d.rsuAc, 1, 1) + ' kg', 'var(--green)', d.rsuAc === undefined ? 'Sem publicação' : 'Acumulado', 'flat')
+      + linha('RSU (acum.)', d.rsuAc === undefined ? '—' : nd(d.rsuAc, 1, 1) + ' kg', 'var(--green)', d.rsuAc === undefined ? semD : (d.acumNota || 'Acumulado'), 'flat')
       + linha('Advertências (mês / acum.)', d.adv === undefined ? '—' : fmt(d.adv) + ' / ' + fmt(d.advAc), 'var(--green)',
-              d.adv === undefined ? 'Sem publicação' : 'Sem retiradas', d.adv === undefined ? 'flat' : 'up');
+              d.adv === undefined ? semD : 'Sem retiradas', d.adv === undefined ? 'flat' : 'up');
   }
 
   renderCalendario(m);
@@ -1547,10 +1601,13 @@ function renderMes(){
 }
 
 /* ══ CHARTS ══ */
-const LABELS = MONTHS.map(m => M_ABR[m]);
-const ALLW  = MONTHS.map(m => DATA[m].w);
-const ALLF  = MONTHS.map(m => DATA[m].f);
-const ALLG  = MONTHS.map(m => DATA[m].gas);
+/* Agosto a Outubro de 2026 não estão carregados: o eixo mostra essa falha. */
+const EIXO = MONTHS.slice(); EIXO.splice(EIXO.indexOf('nov26'), 0, null);
+const LABELS = EIXO.map(m => m ? M_ABR[m] + ' ' + M_YEAR[m].slice(2) : 'Ago–Out 26');
+const val = k => EIXO.map(m => m ? DATA[m][k] : null);
+const ALLW  = val('w');
+const ALLF  = val('f');
+const ALLG  = val('gas');
 
 const baseOpts = {
   responsive:true, maintainAspectRatio:false,
@@ -1580,7 +1637,7 @@ new Chart(ctxF,{type:'bar',data:{
   labels:LABELS,
   datasets:[{
     data:ALLF,
-    backgroundColor:MONTHS.map((m,i)=>currMonth===m?'rgba(191,95,255,.85)':'rgba(191,95,255,.35)'),
+    backgroundColor:EIXO.map((m,i)=>currMonth===m?'rgba(191,95,255,.85)':'rgba(191,95,255,.35)'),
     borderColor:'#BF5FFF',borderWidth:1.5,borderRadius:6
   }]
 }, options:{...baseOpts}});
@@ -1729,10 +1786,10 @@ function popupHTML(m){
   <div class="ptitle">🏥 HMRL — Hospital Militar de Luena</div>
   <div style="font-size:10px;color:#6B7694;font-family:'JetBrains Mono',monospace;margin-bottom:12px;">Luena · Moxico · Angola &nbsp;|&nbsp; 14DC-DEI/SV/2021 &nbsp;|&nbsp; ${M_LABEL[m]}</div>
   <div class="pgrid">
-    <div class="pkpi"><div class="pkv" style="color:#39FF14">${d.w}</div><div class="pkl">Trabalhadores</div></div>
-    <div class="pkpi"><div class="pkv" style="color:#FFD000">${d.ch.toFixed(2)}%</div><div class="pkl">Checklist</div></div>
-    <div class="pkpi"><div class="pkv" style="color:#00FF9F">${d.acc}</div><div class="pkl">Acidentes</div></div>
-    <div class="pkpi"><div class="pkv" style="color:#00F5FF">${d.h.toLocaleString('pt-PT')}</div><div class="pkl">H. Trabalhadas</div></div>
+    <div class="pkpi"><div class="pkv" style="color:#39FF14">${fmt(d.w)}</div><div class="pkl">Trabalhadores</div></div>
+    <div class="pkpi"><div class="pkv" style="color:#FFD000">${d.ch === null ? '—' : d.ch.toFixed(2) + '%'}</div><div class="pkl">Checklist</div></div>
+    <div class="pkpi"><div class="pkv" style="color:#00FF9F">${fmt(d.acc)}</div><div class="pkl">Acidentes</div></div>
+    <div class="pkpi"><div class="pkv" style="color:#00F5FF">${nd(d.h)}</div><div class="pkl">H. Trabalhadas</div></div>
   </div>
 </div>`;
 }

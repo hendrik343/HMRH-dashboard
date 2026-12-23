@@ -410,9 +410,11 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
       <button class="mbtn" onclick="setMonth('jul',this)">JUL 2026</button>
       <button class="mbtn" onclick="setMonth('ago26',this)">AGO 2026</button>
       <button class="mbtn" onclick="setMonth('set26',this)">SET 2026</button>
-      <button class="mbtn active" onclick="setMonth('out26',this)">OUT 2026</button>
+      <button class="mbtn" onclick="setMonth('out26',this)">OUT 2026</button>
+      <button class="mbtn" onclick="setMonth('nov26',this)">NOV 2026</button>
+      <button class="mbtn active" onclick="setMonth('dez26',this)">DEZ 2026</button>
     </div>
-    <div class="period-pill" id="period-pill">Ago 2025 → Out 2026</div>
+    <div class="period-pill" id="period-pill">Ago 2025 → Dez 2026</div>
     <div class="theme-toggle" aria-label="Modo de visualização" data-i18n-skip>
       <button class="theme-btn" id="darkModeBtn" type="button" onclick="setTheme('dark')">Dark</button>
       <button class="theme-btn active" id="lightModeBtn" type="button" onclick="setTheme('light')">Normal</button>
@@ -676,7 +678,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
 <div class="charts-row">
   <div class="chart-card">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 10px var(--violet)"></div>Trabalhadores — Ago 2025 → Out 2026</div>
+      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 10px var(--violet)"></div>Trabalhadores — Ago 2025 → Dez 2026</div>
     </div>
     <div class="chart-body"><canvas id="cW"></canvas></div>
   </div>
@@ -717,7 +719,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
   <div class="tcard">
     <div class="ch">
       <div class="ctitle"><div class="cdot" style="background:var(--orange);box-shadow:0 0 10px var(--orange)"></div>
-        <span id="amb-title">Consumos Ambientais — Outubro 2026 (Verificado)</span>
+        <span id="amb-title">Consumos Ambientais — Dezembro 2026 (Verificado)</span>
       </div>
     </div>
     <table>
@@ -762,7 +764,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
   <!-- Donut chart -->
   <div class="wf-donut-card">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 8px var(--violet)"></div><span>Efetivos por Empresa · <span id="donut-mes">Out 2026</span></span></div>
+      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 8px var(--violet)"></div><span>Efetivos por Empresa · <span id="donut-mes">Dez 2026</span></span></div>
       <div style="font-size:9px;font-family:'JetBrains Mono',monospace;color:var(--muted)" id="donut-total">11 total</div>
     </div>
     <div class="wf-donut-body"><canvas id="cDonut"></canvas></div>
@@ -800,7 +802,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
   <!-- Company breakdown table -->
   <div class="wf-table-card tcard">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 8px var(--violet)"></div><span>Detalhe por Empresa · <span id="emp-mes">Out 2026</span></span></div>
+      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 8px var(--violet)"></div><span>Detalhe por Empresa · <span id="emp-mes">Dez 2026</span></span></div>
     </div>
     <table>
       <thead>
@@ -970,7 +972,7 @@ body.theme-light .hse-plano .hp-mini-date{color:#166534!important;background:rgb
       <p class="hp-sub">Datas principais integradas no Mapa de Presença acima · documentos e licenças mantidos nesta área.</p>
     </div>
     <div class="hp-banner-actions">
-      <span class="hp-month-label">Outubro 2026</span>
+      <span class="hp-month-label">Dezembro 2026</span>
     </div>
   </header>
   <div class="hp-content-grid">
@@ -989,13 +991,13 @@ body.theme-light .hse-plano .hp-mini-date{color:#166534!important;background:rgb
       <section class="hp-inspections" aria-label="Plano de Inspecções Programadas">
         <h3 class="hp-ops-title">Plano de Inspecções Programadas</h3>
         <div class="hp-inspection-list">
-          <article class="hp-inspection-row"><span class="hp-row-icon" aria-hidden="true">□</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Andaimes</span><span class="hp-mini-badge">Semanal</span></div><span class="hp-row-rule">2.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date">05/10</span><span class="hp-mini-date">12/10</span><span class="hp-mini-date">19/10</span><span class="hp-mini-date">26/10</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
-          <article class="hp-inspection-row"><span class="hp-row-icon" aria-hidden="true">◎</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Instalações Sociais</span><span class="hp-mini-badge">Semanal</span></div><span class="hp-row-rule">4.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date">07/10</span><span class="hp-mini-date">14/10</span><span class="hp-mini-date">21/10</span><span class="hp-mini-date">28/10</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
-          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">▣</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Equip. Ligeiros e Pesados</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">1.ª 3.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date">06/10</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
-          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">!</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Extintores</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">2.ª 3.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date" title="Realizada a 23/10 (registo RM037)">23/10 ✓</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
-          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">+</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Caixa Primeiros Socorros</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">3.ª 3.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date">20/10</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
-          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">⌁</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Quadros Eléctricos</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">Última 3.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date" title="Realizada a 28/10 (registo RM037)">28/10 ✓</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
-          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">✓</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Check-list HSE</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">Último dia</span></div><div class="hp-date-pills"><span class="hp-mini-date" title="Check-list de Outubro: 98,11%">31/10 ✓</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
+          <article class="hp-inspection-row"><span class="hp-row-icon" aria-hidden="true">□</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Andaimes</span><span class="hp-mini-badge">Semanal</span></div><span class="hp-row-rule">2.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date">07/12</span><span class="hp-mini-date">14/12</span><span class="hp-mini-date">21/12</span><span class="hp-mini-date">28/12</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
+          <article class="hp-inspection-row"><span class="hp-row-icon" aria-hidden="true">◎</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Instalações Sociais</span><span class="hp-mini-badge">Semanal</span></div><span class="hp-row-rule">4.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date">02/12</span><span class="hp-mini-date">09/12</span><span class="hp-mini-date">16/12</span><span class="hp-mini-date">23/12</span><span class="hp-mini-date">30/12</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
+          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">▣</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Equip. Ligeiros e Pesados</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">1.ª 3.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date">01/12</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
+          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">!</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Extintores</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">2.ª 3.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date" title="Realizada a 16/12 (registo RM039)">16/12 ✓</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
+          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">+</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Caixa Primeiros Socorros</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">3.ª 3.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date">15/12</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
+          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">⌁</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Quadros Eléctricos</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">Última 3.ª-feira</span></div><div class="hp-date-pills"><span class="hp-mini-date" title="Realizada a 16/12 (registo RM039)">16/12 ✓</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
+          <article class="hp-inspection-row"><span class="hp-row-icon hp-row-icon--monthly" aria-hidden="true">✓</span><div class="hp-row-main"><div class="hp-row-top"><span class="hp-inspection-title">Check-list HSE</span><span class="hp-mini-badge hp-mini-badge--monthly">Mensal</span></div><span class="hp-row-rule">Último dia</span></div><div class="hp-date-pills"><span class="hp-mini-date" title="Check-list de Dezembro: 94,34%">31/12 ✓</span></div><div class="hp-row-actions"><button class="hp-icon-btn hp-icon-btn--upload" type="button" title="Upload" aria-label="Upload">⇧</button><button class="hp-icon-btn hp-icon-btn--download" type="button" title="Download" aria-label="Download">⇩</button><button class="hp-icon-btn hp-icon-btn--due" type="button" title="Data Devida" aria-label="Data Devida">◷</button></div></article>
         </div>
       </section>
     </div>
@@ -1026,17 +1028,23 @@ body.theme-light .hse-plano .hp-mini-date{color:#166534!important;background:rgb
         <div>
           <span class="hp-docs-kicker">Documentação HSE — Cabinda</span>
           <h3>Repositório de Documentos · HMRC</h3>
-          <p>59 documentos · Mar, Ago, Set e Out 2026 integrados · pasta Google Drive ligada.</p>
+          <p>65 documentos · Mar e Ago a Dez 2026 integrados · pasta Google Drive ligada.</p>
         </div>
         <a class="hp-drive" href="https://drive.google.com/drive/folders/1vCgKGJHByR4LWzFaD6jvO0CN28Z__PCR" target="_blank" rel="noopener">Google Drive ↗</a>
       </header>
       <div class="hp-actions" aria-label="Fluxo de documentos">
-        <button class="hp-action hp-action--active" type="button" onclick="alert('Documentos de Outubro (RM037) disponíveis nesta lista; arquivo completo no Google Drive HMRC.');return false;">Download</button>
+        <button class="hp-action hp-action--active" type="button" onclick="alert('Documentos de Dezembro (RM039) disponíveis nesta lista; arquivo completo no Google Drive HMRC.');return false;">Download</button>
         <button class="hp-action" type="button" onclick="window.open('https://drive.google.com/drive/folders/1vCgKGJHByR4LWzFaD6jvO0CN28Z__PCR','_blank');return false;">Upload</button>
         <button class="hp-action" type="button" onclick="alert('Trânsito Google Drive ligado à raiz HMRC para ficheiros em revisão e partilha.');return false;">Trânsito</button>
         <button class="hp-action" type="button" onclick="alert('Extracção para Google Drive: arquivar documentos finais na raiz HMRC ligada.');return false;">Extrair</button>
       </div>
       <div class="hp-docs-list">
+        <a class="hp-doc" href="./documentos-dezembro/HMRC_Relatorio_Mensal_HSE_039_2026-12_Rev-01.docx" download><span class="hp-doc-type hp-doc-type--doc">DOC</span><span class="hp-doc-name">Relatório Mensal HSE RM Nº 039 · Dezembro 2026</span><span class="hp-doc-src">DOCX</span></a>
+        <a class="hp-doc" href="./documentos-dezembro/HMRC_Checklist_RM_039_2026-12_Rev-01.xlsx" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Checklist RM Nº 039 · Dezembro 2026</span><span class="hp-doc-src">XLSX</span></a>
+        <a class="hp-doc" href="./documentos-dezembro/HMRC_Quadro_de_Sinistralidade_RM_039_2026-12.xlsx" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Quadro de Sinistralidade RM Nº 039 · Dezembro 2026</span><span class="hp-doc-src">XLSX</span></a>
+        <a class="hp-doc" href="./documentos-novembro/HMRC_Relatorio_Mensal_HSE_038_2026-11_Rev-01.docx" download><span class="hp-doc-type hp-doc-type--doc">DOC</span><span class="hp-doc-name">Relatório Mensal HSE RM Nº 038 · Novembro 2026</span><span class="hp-doc-src">DOCX</span></a>
+        <a class="hp-doc" href="./documentos-novembro/HMRC_Checklist_RM_038_2026-11_Rev-01.xlsx" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Checklist RM Nº 038 · Novembro 2026</span><span class="hp-doc-src">XLSX</span></a>
+        <a class="hp-doc" href="./documentos-novembro/HMRC_Quadro_de_Sinistralidade_RM_038_2026-11.xlsx" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Quadro de Sinistralidade RM Nº 038 · Novembro 2026</span><span class="hp-doc-src">XLSX</span></a>
         <a class="hp-doc" href="./documentos-outubro/HMRC_Relatorio_Mensal_HSE_037_2026-10_Rev-01.docx" download><span class="hp-doc-type hp-doc-type--doc">DOC</span><span class="hp-doc-name">Relatório Mensal HSE RM Nº 037 · Outubro 2026</span><span class="hp-doc-src">DOCX</span></a>
         <a class="hp-doc" href="./documentos-outubro/HMRC_Checklist_RM_037_2026-10_Rev-01.xlsx" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Checklist RM Nº 037 · Outubro 2026</span><span class="hp-doc-src">XLSX</span></a>
         <a class="hp-doc" href="./documentos-outubro/HMRC_Quadro_de_Sinistralidade_RM_037_2026-10.xlsx" download><span class="hp-doc-type hp-doc-type--xls">XLS</span><span class="hp-doc-name">Quadro de Sinistralidade RM Nº 037 · Outubro 2026</span><span class="hp-doc-src">XLSX</span></a>
@@ -1163,11 +1171,11 @@ body.theme-light .hse-plano .hp-mini-date{color:#166534!important;background:rgb
    dias perdidos, índices); o resto fica "—" e o mês vem marcado como parcial.
    Índice de frequência acumulado: valores do Quadro de Sinistralidade (1 acidente
    / horas acumuladas × 10^6), que é a fonte de cálculo. */
-const MONTHS = ['ago','set','out','nov','dez','jan','fev','mar','abr','mai','jun','jul','ago26','set26','out26'];
-const M_LABEL = {ago:'AGO 2025',set:'SET 2025',out:'OUT 2025',nov:'NOV 2025',dez:'DEZ 2025',jan:'JAN 2026',fev:'FEV 2026',mar:'MAR 2026',abr:'ABR 2026',mai:'MAI 2026',jun:'JUN 2026',jul:'JUL 2026',ago26:'AGO 2026',set26:'SET 2026',out26:'OUT 2026'};
-const M_ABR   = {ago:'Ago',set:'Set',out:'Out',nov:'Nov',dez:'Dez',jan:'Jan',fev:'Fev',mar:'Mar',abr:'Abr',mai:'Mai',jun:'Jun',jul:'Jul',ago26:'Ago',set26:'Set',out26:'Out'};
-const M_YEAR  = {ago:2025,set:2025,out:2025,nov:2025,dez:2025,jan:2026,fev:2026,mar:2026,abr:2026,mai:2026,jun:2026,jul:2026,ago26:2026,set26:2026,out26:2026};
-const M_IDX   = {jan:0,fev:1,mar:2,abr:3,mai:4,jun:5,jul:6,ago:7,set:8,out:9,nov:10,dez:11,ago26:7,set26:8,out26:9};
+const MONTHS = ['ago','set','out','nov','dez','jan','fev','mar','abr','mai','jun','jul','ago26','set26','out26','nov26','dez26'];
+const M_LABEL = {ago:'AGO 2025',set:'SET 2025',out:'OUT 2025',nov:'NOV 2025',dez:'DEZ 2025',jan:'JAN 2026',fev:'FEV 2026',mar:'MAR 2026',abr:'ABR 2026',mai:'MAI 2026',jun:'JUN 2026',jul:'JUL 2026',ago26:'AGO 2026',set26:'SET 2026',out26:'OUT 2026',nov26:'NOV 2026',dez26:'DEZ 2026'};
+const M_ABR   = {ago:'Ago',set:'Set',out:'Out',nov:'Nov',dez:'Dez',jan:'Jan',fev:'Fev',mar:'Mar',abr:'Abr',mai:'Mai',jun:'Jun',jul:'Jul',ago26:'Ago',set26:'Set',out26:'Out',nov26:'Nov',dez26:'Dez'};
+const M_YEAR  = {ago:2025,set:2025,out:2025,nov:2025,dez:2025,jan:2026,fev:2026,mar:2026,abr:2026,mai:2026,jun:2026,jul:2026,ago26:2026,set26:2026,out26:2026,nov26:2026,dez26:2026};
+const M_IDX   = {jan:0,fev:1,mar:2,abr:3,mai:4,jun:5,jul:6,ago:7,set:8,out:9,nov:10,dez:11,ago26:7,set26:8,out26:9,nov26:10,dez26:11};
 const M_FULL  = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
 const M_TITLE = m => M_ABR[m] + ' ' + M_YEAR[m];
 const M_CHART = m => M_ABR[m] + ' ' + String(M_YEAR[m]).slice(2);
@@ -1209,9 +1217,14 @@ const DATA = {
   /* RM037 Rev.01 · Outubro 2026 */
   out26: {w:11, ch:98.11, t:5, p:0, f:7, i:0, acc:0, agua:8.8, gas:0, elec:1647.5,
           tac:2989, pac:13, pacPct:0.43, accAc:1, dp:0, ifq:1.27, ig:0.00, fa:2},
+  /* nov 2026 = RM038 Rev.01 · dez 2026 = RM039 Rev.01 */
+  nov26: {w:11, ch:96.23, t:6, p:0, f:6, i:0, acc:0, agua:10.3, gas:0, elec:1688.4,
+          tac:2995, pac:13, pacPct:0.43, accAc:1, dp:0, ifq:1.26, ig:0.00, fa:2},
+  dez26: {w:17, ch:94.34, t:0, p:0, f:3, i:0, acc:0, agua:6.5, gas:0, elec:904.2,
+          tac:2995, pac:13, pacPct:0.43, accAc:1, dp:0, ifq:1.26, ig:0.00, fa:1},
 };
 
-const LATEST = 'out26';
+const LATEST = 'dez26';
 let currMonth = LATEST;
 
 function fmt(n){ if(n===null||n===undefined) return '—'; n=Math.round(n); return n>=1000?n.toLocaleString('pt-PT'):String(n); }
@@ -1253,7 +1266,7 @@ function renderKPIs(){
   document.getElementById('ki').textContent=fmt(d.i);
   document.getElementById('kid').innerHTML=d.i==null?'<span class="flat">—</span>':d.i===0?'<span class="up">✓ Zero incidentes</span>':`<span class="dn">▲ ${d.i}</span>`;
   document.getElementById('kp').textContent=fmt(d.p);
-  document.getElementById('kpd').innerHTML=d.p==null?'<span class="flat">—</span>':d.p===0?'<span class="up">✓ 100% Negativos</span>':`<span class="dn">▲ ${d.p} positivo(s)</span>`;
+  document.getElementById('kpd').innerHTML=d.p==null?'<span class="flat">—</span>':d.t===0?'<span class="flat">Sem testes no mês</span>':d.p===0?'<span class="up">✓ 100% Negativos</span>':`<span class="dn">▲ ${d.p} positivo(s)</span>`;
 
   document.getElementById('sc-w').textContent=fmt(d.w);
   document.getElementById('sc-ch').textContent=pf(d.ch);
@@ -1569,6 +1582,87 @@ const MES_DETALHE = {
       ['Entulho', 0, 'm³', 1101.84, 'var(--amber)', '255,208,0', 'Lixeira', 'flat'],
       ['Biodegradáveis', 0, 'kg', 3480, 'var(--orange)', '255,107,0', 'Lixeira', 'flat']
     ]
+  },
+  nov26: {
+    situacoes: [
+      {estado:'resolved', nome:'👷 Estaleiro em fase final — 11 efectivos (VAMED, Joferamo e Filhos, Afrilim)', tag:'Desmobilização',
+       meta:['Nov 2026','Efectivo: Out 11 → Nov 11',{txt:'Segurança patrimonial: Joferamo e Filhos',cor:'var(--cyan)'}]},
+      {estado:'resolved', nome:'🦺 Segurança e Saúde do Trabalho — nada a registar', tag:'Sem ocorrências',
+       meta:['Nov 2026','0 acidentes · 0 dias perdidos',{txt:'Í. Frequência acum. 1,26 · Í. Gravidade 0,00',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'📋 Checklist HSE — 96,23% · EXCELENTE', tag:'Excelente',
+       meta:['Nov 2026','RM038 Rev.01',{txt:'2 não conformidades (1.27 e 2.4)',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'🚩 Mastros e bandeiras — bandeiras não instaladas', tag:'Não conforme',
+       meta:['Checklist item 2.4',{txt:'Requer alteração da posição dos mastros',cor:'var(--amber)'},'Plano de imagem']},
+      {estado:'unresolved', nome:'🤝 Interacção com a comunidade', tag:'Sem acções no mês',
+       meta:['Nov 2026','Checklist item 1.27',{txt:'Última acção: 17 Out 2026',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'📑 Seguro de Acidentes de Trabalho — recibo da renovação', tag:'A aguardar',
+       meta:['Apólice com renovação automática',{txt:'Recibo mais recente por receber',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'🔊 Estudos Técnicos — gases, partículas e ruído', tag:'Trimestral',
+       meta:['Nov 2026',{txt:'Sem medição no mês',cor:'var(--amber)'}]},
+      {estado:'resolved', nome:'🧯 Extintores e ⚡ quadros eléctricos — verificação mensal', tag:'Conforme',
+       meta:['Nov 2026','4 extintores e 5 quadros',{txt:'Todos conformes',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'✅ Advertências — 0 no mês / 13 acumuladas', tag:'Sem ocorrências',
+       meta:['Nov 2026','1 retirada definitiva acumulada',{txt:'0 retiradas no mês',cor:'var(--green)'}]},
+      {estado:'unresolved', nome:'🧯 Simulacro — último realizado a 10 Jun 2026', tag:'Sem simulacro no mês',
+       meta:['Segurança · queda de nível diferente',{txt:'Planear o próximo simulacro',cor:'var(--amber)'}]},
+      {estado:'resolved', nome:'🛡️ Formação da Segurança Patrimonial — Código de Conduta, SEA e GBV', tag:'2 acções',
+       meta:['20 e 26 Nov 2026','Joferamo e Filhos',{txt:'6 participantes · 270 min',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'🍺 Controlo de alcoolemia — 6 testes / 0 positivos', tag:'Conforme',
+       meta:['Nov 2026','Acumulado: 2.995 testes · 13 positivos (0,43%)',{txt:'100% negativos no mês',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'🚮 Resíduos — RSU 34 kg · biodegradáveis 87 kg · entulho 0', tag:'Monitorizado',
+       meta:['Nov 2026','Organizações AP → Lixeira da Planície',{txt:'0 incidentes ambientais',cor:'var(--green)'}]}
+    ],
+    empresas: [
+      ['VAMED','Gestor do Projecto',6,'0,245,255'],
+      ['Joferamo e Filhos','Segurança Patrimonial',4,'255,208,0'],
+      ['Afrilim','Limpeza',1,'255,45,120']
+    ],
+    residuos: [
+      ['RSU', 34, 'kg', 10196, 'var(--green)', '0,255,159', 'Lixeira', 'up'],
+      ['Entulho', 0, 'm³', 1101.84, 'var(--amber)', '255,208,0', 'Lixeira', 'flat'],
+      ['Biodegradáveis', 87, 'kg', 3567, 'var(--orange)', '255,107,0', 'Lixeira', 'flat']
+    ]
+  },
+  dez26: {
+    situacoes: [
+      {estado:'resolved', nome:'👷 Efectivo — 17 trabalhadores (Mota-Engil 7, VAMED 6, Joferamo 3, Afrilim 1)', tag:'Registado',
+       meta:['Dez 2026','Efectivo: Nov 11 → Dez 17',{txt:'Mota-Engil volta a constar no relatório',cor:'var(--cyan)'}]},
+      {estado:'resolved', nome:'🦺 Segurança e Saúde do Trabalho — nada a registar', tag:'Sem ocorrências',
+       meta:['Dez 2026','0 acidentes · 0 dias perdidos',{txt:'Í. Frequência acum. 1,26 · Í. Gravidade 0,00',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'📋 Checklist HSE — 94,34% · EXCELENTE', tag:'Excelente',
+       meta:['Dez 2026','RM039 Rev.01',{txt:'3 não conformidades (1.21, 1.27 e 2.4)',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'🍺 Controlo de alcoolemia — 0 testes no mês', tag:'Sem testes',
+       meta:['Checklist item 1.21','Acumulado: 2.995 testes · 13 positivos (0,43%)',{txt:'Sem testes realizados em Dezembro',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'🚩 Mastros e bandeiras — bandeiras não instaladas', tag:'Não conforme',
+       meta:['Checklist item 2.4',{txt:'Requer alteração da posição dos mastros',cor:'var(--amber)'},'Plano de imagem']},
+      {estado:'unresolved', nome:'🤝 Interacção com a comunidade', tag:'Sem acções no mês',
+       meta:['Dez 2026','Checklist item 1.27',{txt:'Última acção: 17 Out 2026',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'📑 Seguro de Acidentes de Trabalho — recibo da renovação', tag:'A aguardar',
+       meta:['Apólice com renovação automática',{txt:'Recibo mais recente por receber',cor:'var(--amber)'}]},
+      {estado:'unresolved', nome:'🔊 Estudos Técnicos — gases, partículas e ruído', tag:'Trimestral',
+       meta:['Dez 2026',{txt:'Sem medição no mês',cor:'var(--amber)'}]},
+      {estado:'resolved', nome:'🧯 Extintores e ⚡ quadros eléctricos — verificação mensal', tag:'Conforme',
+       meta:['16 Dez 2026','4 extintores e 5 quadros',{txt:'Todos conformes',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'✅ Advertências — 0 no mês / 13 acumuladas', tag:'Sem ocorrências',
+       meta:['Dez 2026','1 retirada definitiva acumulada',{txt:'0 retiradas no mês',cor:'var(--green)'}]},
+      {estado:'unresolved', nome:'🧯 Simulacro — último realizado a 10 Jun 2026', tag:'Sem simulacro no mês',
+       meta:['Segurança · queda de nível diferente',{txt:'Planear o próximo simulacro',cor:'var(--amber)'}]},
+      {estado:'resolved', nome:'🛡️ Formação da Segurança Patrimonial — Código de Conduta, SEA e GBV', tag:'1 acção',
+       meta:['16 Dez 2026','Joferamo e Filhos',{txt:'3 participantes · 135 min',cor:'var(--green)'}]},
+      {estado:'resolved', nome:'🚮 Resíduos — RSU 18 kg · biodegradáveis 69 kg · entulho 0', tag:'Monitorizado',
+       meta:['Dez 2026','Organizações AP → Lixeira da Planície',{txt:'0 incidentes ambientais',cor:'var(--green)'}]}
+    ],
+    empresas: [
+      ['Mota-Engil','Subcontratado de estrutura',7,'255,107,0'],
+      ['VAMED','Gestor do Projecto',6,'0,245,255'],
+      ['Joferamo e Filhos','Segurança Patrimonial',3,'255,208,0'],
+      ['Afrilim','Limpeza',1,'255,45,120']
+    ],
+    residuos: [
+      ['RSU', 18, 'kg', 10214, 'var(--green)', '0,255,159', 'Lixeira', 'up'],
+      ['Entulho', 0, 'm³', 1101.84, 'var(--amber)', '255,208,0', 'Lixeira', 'flat'],
+      ['Biodegradáveis', 69, 'kg', 3636, 'var(--orange)', '255,107,0', 'Lixeira', 'flat']
+    ]
   }
 };
 
@@ -1700,7 +1794,9 @@ function renderMes(){
         jul: {aguaAc:'3.472,6 m³', gasAc:'422.403 L', elecAc:'63.580,8 kWh'},
         ago26: {aguaAc:'3.486,6 m³', gasAc:'425.648 L', elecAc:'65.433,5 kWh'},
         set26: {aguaAc:'3.494,2 m³', gasAc:'426.113 L', elecAc:'67.221,8 kWh'},
-        out26: {aguaAc:'3.503 m³', gasAc:'426.113 L', elecAc:'68.869,3 kWh'}
+        out26: {aguaAc:'3.503 m³', gasAc:'426.113 L', elecAc:'68.869,3 kWh'},
+        nov26: {aguaAc:'3.513,3 m³', gasAc:'426.113 L', elecAc:'70.557,7 kWh'},
+        dez26: {aguaAc:'3.519,8 m³', gasAc:'426.113 L', elecAc:'71.461,9 kWh'}
       }[m] || {};
       const un = function(v, u){ return v == null ? '—' : dec(v) + ' ' + u; };
       ab.innerHTML =
@@ -1820,6 +1916,13 @@ const CAL_EVENTS = {
     23:[{date:'23/10',label:'Extintores · 4 verificados, todos OK',short:'Ext.',cadence:'monthly'}],
     28:[{date:'28/10',label:'Quadros Eléctricos · 4 verificados, bom estado',short:'Quadros',cadence:'monthly'}],
     29:[{date:'29/10',label:'Formação Segurança Patrimonial · Código de Conduta (4 part.)',short:'Form.',cadence:'event'}]
+  },
+  nov26: {
+    20:[{date:'20/11',label:'Formação Segurança Patrimonial · Código de Conduta, SEA/GBV',short:'Form.',cadence:'event'}],
+    26:[{date:'26/11',label:'Formação Segurança Patrimonial · Código de Conduta, SEA/GBV',short:'Form.',cadence:'event'}]
+  },
+  dez26: {
+    16:[{date:'16/12',label:'Formação Segurança Patrimonial · Código de Conduta (3 part.)',short:'Form.',cadence:'event'},{date:'16/12',label:'Extintores · 4 verificados, conformes',short:'Ext.',cadence:'monthly'},{date:'16/12',label:'Quadros Eléctricos · 5 verificados, conformes',short:'Quadros',cadence:'monthly'}]
   }
 };
 function renderCalendar(m){
