@@ -5,7 +5,7 @@
   <title>HSE Dashboard - HMRH Huambo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&amp;family=Orbitron:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
@@ -1430,49 +1430,90 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="./look.css">
+  <aside class="lado" id="lado" aria-label="Menu">
+    <div class="lado-marca"><img src="./vamed-wwh-logo-dark.png" alt="VAMED + WWH"></div>
+    <nav>
+      <h2>Obra</h2>
+      <a href="#visao"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg><span>Visão geral</span></a>
+      <a href="#efectivo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 5a3.5 3.5 0 010 6.5M18 14.5c2.200.8 3.500 2.700 3.500 5.500"/></svg><span>Efectivo</span></a>
+      <a href="#situacoes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17v.1"/></svg><span>Situações HSE</span></a>
+      <h2>Segurança</h2>
+      <a href="#checklist"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.500 13l2.500 2.500 4.500-5"/></svg><span>Checklist mensal</span></a>
+      <a href="#planeamento"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M4 12h13M4 18h7"/><path d="M17 4v4M20 10v4M15 16v4"/></svg><span>Planeamento e actas</span></a>
+      <a href="#calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span>Calendário HSE</span></a>
+      <a href="#verificacoesSection"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7"/></svg><span>Plano de verificações</span></a>
+      <h2>Análise</h2>
+      <a href="#indicadores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span>Indicadores</span></a>
+      <a href="#ambiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 9 11 5 20 4c0 9-4 15-12 15M5 21c1-5 4-8 8-10"/></svg><span>Ambiente e recursos</span></a>
+      <a href="#licencas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.500L7.500 21l4.500-2.500 4.500 2.500-1.500-7.500"/></svg><span>Licenças</span></a>
+      <a href="#docsSection"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg><span>Documentos</span></a>
+    </nav>
+    <div class="lado-obra" aria-hidden="true"><svg viewBox="0 0 232 130"><path d="M0 129.500h232M14 129V84h66v45M14 99h66M14 114h66M30 84v45M47 84v45M63 84v45M92 129V58h74v71M92 72h74M92 86h74M92 100h74M92 114h74M110 58v71M129 58v71M148 58v71M123 46h12M129 40v12M178 129V20h8v109M178 32l8 12-8 12 8 12-8 12 8 12-8 12 8 12M100 20h122M182 6L108 20M182 6l36 14M182 6v14M116 20v20M212 20v10h8V20"/></svg></div>
+  </aside>
+  <button class="veu" id="veu" type="button" aria-label="Fechar menu"></button>
   <main class="page">
-    <header>
-      <div class="brand">
-        <img class="marca" src="./vamed-wwh-logo.png" alt="VAMED + WWH">
-        <div>
+    <header class="topo">
+      <button class="topo-menu" id="menuBtn" type="button" aria-label="Abrir menu" aria-controls="lado" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="topo-titulo">
         <h1>HSE Dashboard · Hospital Militar Regional do Huambo</h1>
         <div class="sub">HMRH · N.º Obra: 13DC - DEI/SV/2021 · VAMED Healthcare Projects · Coordenador HSE: Hendrik Silva</div>
-        </div>
       </div>
-      <nav class="months" id="monthButtons"><button class="month-btn" data-month="set" onclick="setMonth('set')">SET 2025</button><button class="month-btn" data-month="out" onclick="setMonth('out')">OUT 2025</button><button class="month-btn" data-month="nov" onclick="setMonth('nov')">NOV 2025</button><button class="month-btn" data-month="dez" onclick="setMonth('dez')">DEZ 2025</button><button class="month-btn" data-month="jan" onclick="setMonth('jan')">JAN 2026</button><button class="month-btn" data-month="fev" onclick="setMonth('fev')">FEV 2026</button><button class="month-btn" data-month="mar" onclick="setMonth('mar')">MAR 2026</button><button class="month-btn" data-month="abr" onclick="setMonth('abr')">ABR 2026</button><button class="month-btn" data-month="mai" onclick="setMonth('mai')">MAI 2026</button><button class="month-btn" data-month="jun" onclick="setMonth('jun')">JUN 2026</button><button class="month-btn" data-month="jul" onclick="setMonth('jul')">JUL 2026</button><button class="month-btn" data-month="ago" onclick="setMonth('ago')">AGO 2026</button><button class="month-btn" data-month="set26" onclick="setMonth('set26')">SET 2026</button><button class="month-btn" data-month="out26" onclick="setMonth('out26')">OUT 2026</button></nav>
-      <div class="period" id="periodText">Jun -&gt; Jul 2026</div>
+      <label class="topo-mes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><select id="mesSelect" aria-label="Mês"></select></label>
       <div class="header-actions">
         <div class="mode-toggle" aria-label="Theme mode">
-          <button class="mode-btn" id="darkModeBtn" type="button" onclick="setTheme('dark')">Dark</button>
           <button class="mode-btn active" id="lightModeBtn" type="button" onclick="setTheme('light')">Normal</button>
+          <button class="mode-btn" id="darkModeBtn" type="button" onclick="setTheme('dark')">Dark</button>
         </div>
       </div>
+      <nav id="monthButtons" hidden></nav>
+      <div class="period" id="periodText"></div>
     </header>
 
-    <div class="atalhos-row">
+    <p class="aviso-mes" id="avisoMes" hidden>Outubro de 2026 só tem dados de 1 a 15/10. Os valores não são comparáveis com os de um mês completo.</p>
+
+    <section class="kpis" id="visao">
+      <article class="kpi" id="cAcidentes"><div class="label">Acidentes no mês</div><div class="value" id="kAcidentes">—</div><div class="nota" id="nAcidentes"></div><img src="./look/acidentes.webp" alt=""></article>
+      <article class="kpi" id="cChecklist"><div class="label">Checklist HSE</div><div class="value" id="kChecklist">—</div><div class="nota">resultado mensal</div><div class="delta" id="dChecklist"></div><img src="./look/checklist.webp" alt=""></article>
+      <article class="kpi" id="cAlcoolemia"><div class="label">Testes Alcoolemia</div><div class="value" id="kTests">—</div><div class="nota"><span id="kPositive">0</span> <span>positivos</span></div><div class="delta" id="dPositive"></div><div class="delta" id="dTests"></div><img src="./look/alcoolemia.webp" alt=""></article>
+      <article class="kpi" id="cFormacao"><div class="label">Formação Participantes</div><div class="value" id="kTraining">—</div><div class="nota" id="nFormacao"></div><div class="delta" id="dTraining"></div><img class="cheia" src="./look/formacao.webp" alt=""></article>
+    </section>
+
+    <section class="visao">
+      <div>
+        <article class="panel">
+          <div class="panel-head"><span>Formação e alcoolemia</span>
+            <select id="janela" aria-label="Período do gráfico"><option value="6">Últimos 6 meses</option><option value="12">Últimos 12 meses</option><option value="0">Todos os meses</option></select></div>
+          <div class="combo"><canvas id="comboChart" role="img" aria-label="Participantes em formação e testes de alcoolemia por mês"></canvas></div>
+          <div class="legenda"><span><i></i><span>Participantes em formação</span></span><span><i class="linha"></i><span>Testes de alcoolemia</span></span></div>
+        </article>
+        <article class="panel cresce" id="checklist">
+          <div class="panel-head"><span>Checklist por capítulo</span></div>
+          <div class="caps" id="capitulos"></div>
+          <p class="caps-nota" id="capitulosNota"></p>
+        </article>
+      </div>
+      <div>
+        <article class="panel efectivo" id="efectivo">
+          <div class="panel-head"><span>Efectivo em obra</span></div>
+          <div class="ef-topo"><strong id="kWorkers" hidden></strong><span class="delta" id="dWorkers"></span></div>
+          <div class="ef-corpo" id="efectivoCorpo"></div>
+          <img src="./look/trabalhador.webp" alt="">
+        </article>
+        <article class="panel cresce">
+          <div class="panel-head"><span>Situações HSE do mês</span><a href="#situacoes">Ver detalhe</a></div>
+          <div id="situacoesCorpo"></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="atalhos-row" id="planeamento">
       <div id="planeamento-hse-atalho"></div>
       <div id="actas-atalho"></div>
     </div>
 
-    <section class="kpis">
-      <article class="card"><div class="label">Trabalhadores</div><div class="value lime" id="kWorkers">157</div><div class="delta red" id="dWorkers">-8.2% vs Jun</div></article>
-      <article class="card"><div class="label">Testes Alcoolemia</div><div class="value cyan" id="kTests">0</div><div class="delta red" id="dTests">-100.0% vs Jun</div></article>
-      <article class="card"><div class="label">Checklist HSE</div><div class="value amber" id="kChecklist">98.1%</div><div class="delta muted" id="dChecklist">Estável</div></article>
-      <article class="card"><div class="label">Formação Participantes</div><div class="value violet" id="kTraining">277</div><div class="delta red" id="dTraining">-29.9% vs Jun</div></article>
-      <article class="card"><div class="label">Incid. Ambientais</div><div class="value blue" id="kEnv">0</div><div class="delta green" id="dEnv">Zero incidentes</div></article>
-      <article class="card"><div class="label">Positivos Alcoolemia</div><div class="value red" id="kPositive">0</div><div class="delta green" id="dPositive">100% negativos</div></article>
-    </section>
-
-    <section class="grid">
+    <section class="grid" id="situacoes">
       <article class="panel">
-        <div class="panel-head"><span>Mapa de Angola · HMRH</span><span>Huambo</span></div>
-        <div class="map-wrap">
-          <div id="siteMap"></div>
-          <div class="map-note">
-            <strong>Hospital Militar Regional do Huambo</strong>
-            <span>Centro operacional HSE · Província do Huambo</span>
-          </div>
-        </div>
         <div class="panel-head"><span id="topicsTitle">Situações HSE Identificadas · Set 2026</span></div>
 
 <!--
@@ -1629,13 +1670,25 @@
         </div>
       </article>
 
-      <aside class="panel">
+      <aside class="grid-lado">
+      <article class="panel">
         <div class="panel-head"><span id="detailTitle">Detalhes · Jul 2026</span></div>
         <div class="breakdown" id="breakdown"><div class="break-row"><span>Alcoolemia Testes</span><strong>0</strong></div><div class="break-row"><span>Alcoolemia Positivos</span><strong>0</strong></div><div class="break-row"><span>Acidentes (mês)</span><strong>0</strong></div><div class="break-row"><span>Acidentes (acum.)</span><strong>2</strong></div><div class="break-row"><span>Incid. Ambientais</span><strong>0</strong></div><div class="break-row"><span>Água (m³)</span><strong>—</strong></div><div class="break-row"><span>Gasóleo (L)</span><strong>660</strong></div><div class="break-row"><span>Electricidade (kWh)</span><strong>2 613</strong></div><div class="break-row"><span>Advertências</span><strong>0</strong></div><div class="break-row"><span>RSU mensal</span><strong>660 kg</strong></div><div class="break-row"><span>Í. Incidência</span><strong>0.30</strong></div><div class="break-row"><span>Í. Frequência</span><strong>1.39</strong></div><div class="break-row"><span>Í. Gravidade</span><strong>0.00</strong></div><div class="break-row"><span>Í. Duração</span><strong>0.00</strong></div></div>
+      </article>
+      <article class="panel">
+        <div class="panel-head"><span>Mapa de Angola · HMRH</span><span>Huambo</span></div>
+        <div class="map-wrap">
+          <div id="siteMap"></div>
+          <div class="map-note">
+            <strong>Hospital Militar Regional do Huambo</strong>
+            <span>Centro operacional HSE · Província do Huambo</span>
+          </div>
+        </div>
+      </article>
       </aside>
     </section>
 
-    <section class="charts">
+    <section class="charts" id="indicadores">
       <article class="panel"><div class="panel-head">Trabalhadores · Set 2025 -&gt; Dez 2026</div><div class="chart-wrap"><canvas id="workersChart" width="880" height="276" style="display: block; box-sizing: border-box; height: 138px; width: 440px;"></canvas></div></article>
       <article class="panel"><div class="panel-head">Formação · Participantes</div><div class="chart-wrap"><canvas id="trainingChart" width="880" height="276" style="display: block; box-sizing: border-box; height: 138px; width: 440px;"></canvas></div></article>
       <article class="panel"><div class="panel-head">Consumo de Água · m³</div><div class="chart-wrap"><canvas id="waterChart" width="880" height="276" style="display: block; box-sizing: border-box; height: 138px; width: 440px;"></canvas></div></article>
@@ -1646,7 +1699,7 @@
         <div class="panel-head"><span id="sstTitle">Indicadores SST · Jun vs Jul 2026</span></div>
         <table><thead><tr><th>Indicador</th><th id="sstPrev">Jun</th><th id="sstCurr">Jul</th><th>Var.</th></tr></thead><tbody id="sstBody"><tr><td class="blue"><strong>Trabalhadores</strong></td><td>171</td><td>157</td><td><span class="red">-8.2%</span></td></tr><tr><td class="blue"><strong>Testes Alcoolemia</strong></td><td>316</td><td>0</td><td><span class="red">-100.0%</span></td></tr><tr><td class="blue"><strong>Checklist HSE</strong></td><td>98.1%</td><td>98.1%</td><td><span class="muted">Estável</span></td></tr><tr><td class="blue"><strong>Formação Part.</strong></td><td>395</td><td>277</td><td><span class="red">-29.9%</span></td></tr><tr><td class="blue"><strong>Positivos Alc.</strong></td><td>5</td><td>0</td><td><span class="green">-100.0%</span></td></tr><tr><td class="blue"><strong>Acidentes (mês)</strong></td><td>1</td><td>0</td><td><span class="green">-100.0% vs Jun</span></td></tr><tr><td class="blue"><strong>Acidentes (acum.)</strong></td><td>—</td><td>2</td><td><span class="muted">desde 2023</span></td></tr></tbody></table>
       </article>
-      <article class="panel">
+      <article class="panel" id="ambiente">
         <div class="panel-head"><span id="envTitle">Ambiente &amp; Recursos · Jun vs Jul 2026</span></div>
         <table><thead><tr><th>Recurso</th><th id="envPrev">Jun</th><th id="envCurr">Jul</th><th>Var.</th></tr></thead><tbody id="envBody"><tr><td class="blue"><strong>Água (m³)</strong></td><td>469</td><td>—</td><td><span class="muted">—</span></td></tr><tr><td class="blue"><strong>Gasóleo (L)</strong></td><td>1 412</td><td>660</td><td><span class="red">-53.3%</span></td></tr><tr><td class="blue"><strong>Electricidade (kWh)</strong></td><td>1 672,2</td><td>2 613</td><td><span class="green">+56.3%</span></td></tr><tr><td class="blue"><strong>Incid. Ambientais</strong></td><td>0</td><td>0</td><td><span class="green">Zero</span></td></tr></tbody></table>
       </article>
@@ -1666,7 +1719,7 @@
           <tbody id="companyBody"><tr><td><strong class="amber">BELO EMPREENDIMENTOS</strong></td><td>123</td><td>71.9%</td></tr><tr><td><strong class="amber">FAA</strong></td><td>21</td><td>12.3%</td></tr><tr><td><strong class="amber">VAMED</strong></td><td>12</td><td>7.0%</td></tr><tr><td><strong class="amber">PREFANGOL (Belo)</strong></td><td>5</td><td>2.9%</td></tr><tr><td><strong class="amber">GUEMAKAL (Belo)</strong></td><td>4</td><td>2.3%</td></tr><tr><td><strong class="amber">CEM (Belo)</strong></td><td>3</td><td>1.8%</td></tr><tr><td><strong class="amber">DAR ANGOLA</strong></td><td>1</td><td>0.6%</td></tr><tr><td><strong class="amber">CIPTOP (Belo)</strong></td><td>1</td><td>0.6%</td></tr><tr><td><strong class="amber">AFRILIM</strong></td><td>1</td><td>0.6%</td></tr><tr><td><strong>Total</strong></td><td><strong>171</strong></td><td><strong>100%</strong></td></tr></tbody>
         </table>
       </article>
-      <article class="panel">
+      <article class="panel" id="calendario">
         <div class="panel-head" id="calendarTitle">Calendário HSE · Dez 2026</div>
         <div class="calendar" id="calendar"></div>
         <div class="cal-legend" id="calendarLegend"><span class="cal-key peak">&gt;=90% pico</span><span class="cal-key great">85-90%</span><span class="cal-key good">70-85%</span><span class="cal-key sat">Sábado</span><span class="cal-key event">Eventos em tooltip</span></div>
@@ -1723,7 +1776,7 @@
           </div>
         </section>
       </div>
-      <article class="vrf-licencas-card">
+      <article class="vrf-licencas-card" id="licencas">
         <header class="vrf-licencas-head">
           <div class="vrf-licencas-icon" aria-hidden="true">📑</div>
           <div class="vrf-licencas-title-wrap">
@@ -2189,14 +2242,12 @@
       document.getElementById('kTests').textContent = fmt(d.t);
       document.getElementById('kChecklist').textContent = pct(d.ch);
       document.getElementById('kTraining').textContent = fmt(d.f);
-      document.getElementById('kEnv').textContent = nv(d.i);
       document.getElementById('kPositive').textContent = d.p;
 
       setText('dWorkers', ...delta(d.w, p ? p.w : null, pLabel));
       setText('dTests', ...delta(d.t, p ? p.t : null, pLabel));
       setText('dChecklist', ...delta(d.ch, p ? p.ch : null, pLabel, true));
       setText('dTraining', ...delta(d.f, p ? p.f : null, pLabel));
-      setText('dEnv', ...(d.i == null ? ['Sem registo', 'muted'] : d.i === 0 ? ['Zero incidentes', 'green'] : [`${d.i} incidente(s)`, 'red']));
       setText('dPositive', d.p === 0 ? '100% negativos' : `${d.p} positivo(s)`, d.p === 0 ? 'green' : 'red');
 
       document.getElementById('detailTitle').textContent = `Detalhes · ${short[m]} ${year[m]}`;
@@ -2248,6 +2299,8 @@
       renderCalendar(m);
       renderActas(m);
       renderSituacoes(m);
+      window.hseMes = m;
+      if (window.renderVisao) window.renderVisao(m);
       if (window.siteMapMarker) {
         window.siteMapMarker.setPopupContent('<strong>HMRH · Huambo</strong><br>' + fmt(d.w)
           + ' efetivos · ' + pct(d.ch) + ' checklist HSE<br>' + short[m] + ' ' + year[m]);
@@ -2362,6 +2415,20 @@
       ]
     };
 
+    /* Checklist mensal por capítulo: [nome, imagem, itens conformes, itens aplicáveis].
+       Fonte: folha "HSE Checklist" dos anexos 9.2 do RM042 e do RM043 (itens NA excluídos).
+       Global do RM = (conformes − não conformes) / aplicáveis: Nov 103/105, Dez 95/105. */
+    const checklistCapitulos = {
+      nov26: [
+        ['Documentação', 'checklist', 31, 31], ['Plano de imagem', 'imagem', 5, 5], ['Estaleiro', 'estaleiro', 21, 21], ['Emergência', 'emergencia', 11, 11],
+        ['Inspecções', 'inspeccoes', 5, 6], ['Instalações sociais', 'sociais', 9, 9], ['Frentes de obra', 'frentes', 8, 8], ['Ambiente', 'ambiente', 14, 14]
+      ],
+      dez26: [
+        ['Documentação', 'checklist', 31, 31], ['Plano de imagem', 'imagem', 5, 5], ['Estaleiro', 'estaleiro', 19, 21], ['Emergência', 'emergencia', 10, 11],
+        ['Inspecções', 'inspeccoes', 4, 6], ['Instalações sociais', 'sociais', 9, 9], ['Frentes de obra', 'frentes', 8, 8], ['Ambiente', 'ambiente', 14, 14]
+      ]
+    };
+
     function renderOperacional(m) {
       const d = data[m], mes = `${short[m]} ${year[m]}`;
       const put = (id, t) => { document.getElementById(id).textContent = t; };
@@ -2464,15 +2531,15 @@
       maintainAspectRatio: false,
       plugins: { legend: { display: false } },
       scales: {
-        x: { ticks: { color: '#7b86a3' }, grid: { color: 'rgba(255,255,255,.04)' } },
-        y: { ticks: { color: '#7b86a3' }, grid: { color: 'rgba(255,255,255,.05)' } }
+        x: { ticks: { color: '#7a84a0' }, grid: { display: false } },
+        y: { ticks: { color: '#7a84a0' }, grid: { color: 'rgba(122,132,160,.22)' } }
       }
     };
 
     function makeChart(id, key, color) {
       const chart = new Chart(document.getElementById(id), {
         type: 'bar',
-        data: { labels: chartLabels, datasets: [{ data: months.map(m => data[m][key]), backgroundColor: months.map(() => color), borderRadius: 7 }] },
+        data: { labels: chartLabels, datasets: [{ data: months.map(m => data[m][key]), backgroundColor: months.map(() => color), borderRadius: 4 }] },
         options: chartOptions
       });
       chart.baseColor = color;
@@ -2480,9 +2547,9 @@
     }
 
     const charts = {
-      workers: makeChart('workersChart', 'w', 'rgba(30,144,255,.72)'),
-      training: makeChart('trainingChart', 'f', 'rgba(181,101,255,.72)'),
-      water: makeChart('waterChart', 'water', 'rgba(0,229,255,.72)')
+      workers: makeChart('workersChart', 'w', 'rgba(42,155,212,.72)'),
+      training: makeChart('trainingChart', 'f', 'rgba(42,155,212,.72)'),
+      water: makeChart('waterChart', 'water', 'rgba(42,155,212,.72)')
     };
 
     let siteMap = null;
@@ -2494,7 +2561,7 @@
       document.body.classList.toggle('theme-dark', theme === 'dark');
       document.getElementById('darkModeBtn')?.classList.toggle('active', theme === 'dark');
       document.getElementById('lightModeBtn')?.classList.toggle('active', theme === 'light');
-      localStorage.setItem('hse-theme', theme);
+      localStorage.setItem('hse-tema', theme);
       updateMapTheme(theme);
     }
 
@@ -2516,7 +2583,7 @@
     function updateCharts(active) {
       const activeIndex = months.indexOf(active);
       Object.values(charts).forEach(chart => {
-        chart.data.datasets[0].backgroundColor = chart.data.labels.map((_, i) => i === activeIndex ? 'rgba(255,208,0,.9)' : chart.baseColor.replace('.72', '.35'));
+        chart.data.datasets[0].backgroundColor = chart.data.labels.map((_, i) => i === activeIndex ? '#2A9BD4' : chart.baseColor.replace('.72', '.4'));
         chart.update('none');
       });
     }
@@ -2538,7 +2605,7 @@
         scrollWheelZoom: false
       });
 
-      updateMapTheme(localStorage.getItem('hse-theme') || 'dark');
+      updateMapTheme(localStorage.getItem('hse-tema') || 'light');
 
       const pin = L.divIcon({
         className: '',
@@ -2634,7 +2701,7 @@
 
     const now = new Date();
     document.getElementById('today').textContent = 'Sistema activo · ' + now.toLocaleDateString('pt-PT');
-    setTheme(localStorage.getItem('hse-theme') || 'dark');
+    setTheme(localStorage.getItem('hse-tema') || 'light');
     initSiteMap();
     setMonth('dez26');
 
@@ -3320,5 +3387,6 @@
 </script>
 <script defer src="./licencas-dashboard.js"></script>
 <script src="./planeamento-hse.js"></script>
+<script src="./look.js"></script>
 <script src="./i18n.js"></script>
 </body></html>
