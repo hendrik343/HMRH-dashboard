@@ -18,6 +18,64 @@
 
   /* ---------- frases exactas ---------- */
   var X = {
+    // look novo: menu, cartões e visão geral
+    "Estaleiro": "Site facilities",
+    "Instalações sociais": "Welfare facilities",
+    "Obra": "Site",
+    "Análise": "Analysis",
+    "Visão geral": "Overview",
+    "Efectivo": "Workforce",
+    "Situações HSE": "HSE issues",
+    "Checklist mensal": "Monthly checklist",
+    "Plano de verificações": "Inspection plan",
+    "Indicadores": "Indicators",
+    "Ambiente e recursos": "Environment and resources",
+    "Documentos": "Documents",
+    "Acidentes no mês": "Accidents this month",
+    "resultado mensal": "monthly result",
+    "positivos": "positive",
+    "participantes no mês": "participants this month",
+    "Formação e alcoolemia": "Training and alcohol tests",
+    "Últimos 6 meses": "Last 6 months",
+    "Últimos 12 meses": "Last 12 months",
+    "Todos os meses": "All months",
+    "Participantes em formação": "Training participants",
+    "Testes de alcoolemia": "Alcohol tests",
+    "Checklist por capítulo": "Checklist by chapter",
+    "conformes": "compliant",
+    "Documentação": "Documentation",
+    "Emergência": "Emergency",
+    "Inspecções": "Inspections",
+    "Frentes de obra": "Work fronts",
+    "Efectivo em obra": "Workforce on site",
+    "pessoas": "people",
+    "Subempreiteiros": "Subcontractors",
+    "Outros": "Others",
+    "Sem detalhe por empresa neste mês.": "No breakdown by company for this month.",
+    "Situações HSE do mês": "HSE issues this month",
+    "Ver detalhe": "View details",
+    "situações": "issues",
+    "Por resolver": "Unresolved",
+    "A acompanhar": "Being followed up",
+    "Em ordem": "In order",
+    "Sem detalhe por capítulo carregado para este mês.": "No chapter breakdown loaded for this month.",
+    "Itens conformes sobre itens aplicáveis. O resultado global do relatório desconta também cada não conformidade, por isso é mais baixo do que a soma destes itens.": "Compliant items over applicable items. The overall result in the report also deducts each non-conformity, so it is lower than the sum of these items.",
+    "Abrir menu": "Open menu",
+    "Fechar menu": "Close menu",
+    "Mês": "Month",
+    "Período do gráfico": "Chart period",
+    "Participantes em formação e testes de alcoolemia por mês": "Training participants and alcohol tests per month",
+    "Consumos ambientais": "Environmental consumption",
+    "Calendário HSE": "HSE calendar",
+    "resultado não apurado": "result not determined",
+    "Sem dados": "No data",
+    "Efectivo e alcoolemia": "Workforce and alcohol tests",
+    "Efectivo e alcoolemia por mês": "Workforce and alcohol tests per month",
+    "Segurança patrimonial": "Site security",
+    "Por acompanhar": "To follow up",
+    "situação": "issue",
+    "HSE Dashboard · Hospital Militar Regional de Cabinda": "HSE Dashboard · Cabinda Regional Military Hospital",
+    "As situações HSE só são publicadas a partir do relatório mensal do mês.": "HSE issues are only published from that month's report.",
     'HSE DASHBOARD · Hospital Militar Regional de Cabinda': 'HSE DASHBOARD · Cabinda Regional Military Hospital',
     'HSE Dashboard — HMRC · Hospital Militar Regional de Cabinda': 'HSE Dashboard — HMRC · Cabinda Regional Military Hospital',
     'Hospital Militar Regional de Cabinda': 'Cabinda Regional Military Hospital',
@@ -159,6 +217,9 @@
 
   /* ---------- padrões com números ou meses ---------- */
   var P = [
+    [/^(\d+) acumulados?$/, function (m) { return m[1] + ' cumulative'; }],
+    [/^(\d+) (?:acção|acções) de formação$/, function (m) { return m[1] + (m[1] === '1' ? ' training session' : ' training sessions'); }],
+    [/^Mais (\d+) por acompanhar$/, function (m) { return m[1] + ' more to follow up'; }],
     [/^(\d+) total$/, function (m) { return m[1] + ' total'; }],
     [/^(\d+) empresas \/ subcontratadas$/, function (m) { return m[1] + ' companies / subcontractors'; }],
     [/^(\d+) negativos · (\d+) positivos$/, function (m) { return m[1] + ' negative · ' + m[2] + ' positive'; }],
@@ -228,11 +289,16 @@
     return s !== o ? s : null;
   }
 
+  /* A visão geral mostra os títulos das situações sem o emoji inicial. */
+  var EMOJI = /^[^A-Za-zÀ-ÿ0-9]+/, XS = {};
+  Object.keys(X).forEach(function (k) { if (EMOJI.test(k)) XS[k.replace(EMOJI, '')] = X[k].replace(EMOJI, ''); });
+
   function tr(s) {
     if (!s) return s;
     var k = s.replace(/\s+/g, ' ').trim();
     if (!k || !/[A-Za-zÀ-ÿ]/.test(k)) return null;
     if (Object.prototype.hasOwnProperty.call(X, k)) return X[k];
+    if (Object.prototype.hasOwnProperty.call(XS, k)) return XS[k];
     for (var i = 0; i < P.length; i++) {
       var m = k.match(P[i][0]);
       if (m) { var r = P[i][1](m); if (r != null) return r; }
