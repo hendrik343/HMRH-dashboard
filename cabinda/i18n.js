@@ -19,6 +19,7 @@
   /* ---------- frases exactas ---------- */
   var X = {
     // look novo: menu, cartões e visão geral
+    "Imagens ilustrativas": "Illustrative images",
     "Estaleiro": "Site facilities",
     "Instalações sociais": "Welfare facilities",
     "Obra": "Site",
