@@ -1636,7 +1636,7 @@
     </section>
 
     <section class="charts">
-      <article class="panel"><div class="panel-head">Trabalhadores · Set 2025 -&gt; Out 2026</div><div class="chart-wrap"><canvas id="workersChart" width="880" height="276" style="display: block; box-sizing: border-box; height: 138px; width: 440px;"></canvas></div></article>
+      <article class="panel"><div class="panel-head">Trabalhadores · Set 2025 -&gt; Dez 2026</div><div class="chart-wrap"><canvas id="workersChart" width="880" height="276" style="display: block; box-sizing: border-box; height: 138px; width: 440px;"></canvas></div></article>
       <article class="panel"><div class="panel-head">Formação · Participantes</div><div class="chart-wrap"><canvas id="trainingChart" width="880" height="276" style="display: block; box-sizing: border-box; height: 138px; width: 440px;"></canvas></div></article>
       <article class="panel"><div class="panel-head">Consumo de Água · m³</div><div class="chart-wrap"><canvas id="waterChart" width="880" height="276" style="display: block; box-sizing: border-box; height: 138px; width: 440px;"></canvas></div></article>
     </section>
@@ -1652,11 +1652,11 @@
       </article>
     </section>
 
-    <div class="section-title">Estaleiro · Dados Operacionais · Jul 2026</div>
+    <div class="section-title" id="operTitle">Estaleiro · Dados Operacionais · Dez 2026</div>
     <section class="workforce">
-      <article class="card"><div class="label">Total Efetivos</div><div class="value amber">157</div><div class="delta">9 entidades listadas no relatório</div></article>
-      <article class="card"><div class="label">Formações no Mês</div><div class="value amber">19</div><div class="delta green">277 participantes</div></article>
-      <article class="card"><div class="label">Alcoolemia</div><div class="value amber">0</div><div class="delta muted">0 positivos · 0 negativos · item 1.21 NÃO CONFORME</div></article>
+      <article class="card"><div class="label">Total Efetivos</div><div class="value amber" id="opWorkers">—</div><div class="delta" id="opWorkersSub"></div></article>
+      <article class="card"><div class="label">Formações no Mês</div><div class="value amber" id="opTraining">—</div><div class="delta green" id="opTrainingSub"></div></article>
+      <article class="card"><div class="label">Alcoolemia</div><div class="value amber" id="opAlcohol">—</div><div class="delta muted" id="opAlcoholSub"></div></article>
     </section>
 
     <section class="work-grid">
@@ -1667,55 +1667,19 @@
         </table>
       </article>
       <article class="panel">
-        <div class="panel-head">Calendário HSE · Julho 2026 / Verificações Julho 2026</div>
+        <div class="panel-head" id="calendarTitle">Calendário HSE · Dez 2026</div>
         <div class="calendar" id="calendar"></div>
         <div class="cal-legend" id="calendarLegend"><span class="cal-key peak">&gt;=90% pico</span><span class="cal-key great">85-90%</span><span class="cal-key good">70-85%</span><span class="cal-key sat">Sábado</span><span class="cal-key event">Eventos em tooltip</span></div>
         <div class="calendar-extra-checks" id="calendarExtraChecks"></div>
       </article>
       <article class="panel">
-        <div class="panel-head">Resumo Julho</div>
-        <div class="breakdown">
-          <div class="break-row"><span>Simulacro de derrame (Nº 05)</span><strong class="lime">03 Jul 2026</strong></div>
-          <div class="break-row"><span>Visita Ministro MINDENACVP</span><strong>10 Jul 2026</strong></div>
-          <div class="break-row"><span>Acção comunidade · Colégio S. Francisco</span><strong>16 Jul 2026</strong></div>
-          <div class="break-row"><span>Acidentes acumulados (proj.)</span><strong>2</strong></div>
-          <div class="break-row"><span>Advertências acumuladas (proj.)</span><strong>103</strong></div>
-        </div>
+        <div class="panel-head" id="resumoTitle">Resumo · Dez 2026</div>
+        <div class="breakdown" id="resumoBody"></div>
       </article>
     </section>
 
     <div class="section-title">Documentos &amp; Ficheiros</div>
-    <section class="docs">
-      <article class="panel doc" style="cursor:default" aria-disabled="true">
-        <h3>Relatório Mensal HSE Nº 038</h3>
-        <p>Julho 2026 · Revisão 01</p>
-        <span class="doc-action">Ver aqui</span><span class="doc-download" style="color:var(--amber);font-size:.8em;letter-spacing:.04em;cursor:default">brevemente disponível</span>
-      </article>
-      <article class="panel doc" style="cursor:default" aria-disabled="true">
-        <h3>Simulacro Nº 05</h3>
-        <p>03 Jul 2026 · Derrame — casa de armazenamento de produtos químicos</p>
-        <span class="doc-action">Ver aqui</span><span class="doc-download" style="color:var(--amber);font-size:.8em;letter-spacing:.04em;cursor:default">brevemente disponível</span>
-      </article>
-      <article class="panel doc" style="cursor:default" aria-disabled="true">
-        <h3>Checklist HSE</h3>
-        <p>Resultado mensal · 98,1% · Excelente · Fonte: RM 038</p>
-        <span class="doc-action">Ver aqui</span><span class="doc-download" style="color:var(--amber);font-size:.8em;letter-spacing:.04em;cursor:default">brevemente disponível</span>
-      </article>
-      <article class="panel doc" style="cursor:default" aria-disabled="true">
-        <h3>Quadro de Sinistralidade</h3>
-        <p>Julho 2026 · 0 acidentes mortais · 0 acidentes não mortais · IF 1,39 · II 0,30</p>
-        <span class="doc-action">Ver aqui</span><span class="doc-download" style="color:var(--amber);font-size:.8em;letter-spacing:.04em;cursor:default">brevemente disponível</span>
-      </article>
-      <article class="panel doc" style="cursor:default" aria-disabled="true">
-        <h3>Acção com Comunidade</h3>
-        <p>16 Jul 2026 · Inquérito à direcção do Colégio São Francisco · 6 intervenientes</p>
-        <span class="doc-action">Ver aqui</span><span class="doc-download" style="color:var(--amber);font-size:.8em;letter-spacing:.04em;cursor:default">brevemente disponível</span>
-      </article>
-      <article class="panel doc" style="cursor:default" aria-disabled="true">
-        <h3>Resíduos do Mês</h3>
-        <p>RCD 570 m³ (reaproveitamento) · RSU 660 kg · incidentes ambientais 0</p>
-        <span class="doc-action">Ver aqui</span><span class="doc-download" style="color:var(--amber);font-size:.8em;letter-spacing:.04em;cursor:default">brevemente disponível</span>
-      </article>
+    <section class="docs" id="docsMes">
     </section>
 
     <section class="vrf-section" id="verificacoesSection">
@@ -1838,13 +1802,13 @@
   </main>
 
   <script>
-    const months = ['set','out','nov','dez','jan','fev','mar','abr','mai','jun','jul','ago','set26','out26'];
+    const months = ['set','out','nov','dez','jan','fev','mar','abr','mai','jun','jul','ago','set26','out26','nov26','dez26'];
     const labels = {
       set: 'SET 2025', out: 'OUT 2025', nov: 'NOV 2025', dez: 'DEZ 2025',
-      jan: 'JAN 2026', fev: 'FEV 2026', mar: 'MAR 2026', abr: 'ABR 2026', mai: 'MAI 2026', jun: 'JUN 2026', jul: 'JUL 2026', ago: 'AGO 2026', set26: 'SET 2026', out26: 'OUT 2026'
+      jan: 'JAN 2026', fev: 'FEV 2026', mar: 'MAR 2026', abr: 'ABR 2026', mai: 'MAI 2026', jun: 'JUN 2026', jul: 'JUL 2026', ago: 'AGO 2026', set26: 'SET 2026', out26: 'OUT 2026', nov26: 'NOV 2026', dez26: 'DEZ 2026'
     };
-    const short = { set:'Set', out:'Out', nov:'Nov', dez:'Dez', jan:'Jan', fev:'Fev', mar:'Mar', abr:'Abr', mai:'Mai', jun:'Jun', jul:'Jul', ago:'Ago', set26:'Set', out26:'Out' };
-    const year = { set:'2025', out:'2025', nov:'2025', dez:'2025', jan:'2026', fev:'2026', mar:'2026', abr:'2026', mai:'2026', jun:'2026', jul:'2026', ago:'2026', set26:'2026', out26:'2026' };
+    const short = { set:'Set', out:'Out', nov:'Nov', dez:'Dez', jan:'Jan', fev:'Fev', mar:'Mar', abr:'Abr', mai:'Mai', jun:'Jun', jul:'Jul', ago:'Ago', set26:'Set', out26:'Out', nov26:'Nov', dez26:'Dez' };
+    const year = { set:'2025', out:'2025', nov:'2025', dez:'2025', jan:'2026', fev:'2026', mar:'2026', abr:'2026', mai:'2026', jun:'2026', jul:'2026', ago:'2026', set26:'2026', out26:'2026', nov26:'2026', dez26:'2026' };
     const data = {
       set: {w:219, ch:98.15, t:420, p:0, f:667, i:0, acc:0, water:462, gas:1100, elec:3344},
       out: {w:212, ch:98.11, t:362, p:3, f:671, i:0, acc:0, water:479, gas:3070, elec:1597},
@@ -1876,7 +1840,17 @@
          Solução Frio 5 + Prefangol 3 + Camicuti 3 + Dar 1). Alcoolemia = 240 nos registos (a folha diz 220:
          omite o registo de 15/10). Checklist, água, incidentes e acidentes sem fonte — ficam em branco. */
       out26: {w:130, ch:null, t:240, p:0, f:236, i:null, acc:null, water:null, gas:520, elec:472,
-            rsuKg:138, rcdKg:1275, blackWaterL:36000}
+            rsuKg:138, rcdKg:1275, blackWaterL:36000},
+      /* nov 2026 = RM042 Rev.01 · dez 2026 = RM043 Rev.01, com os Quadros de Sinistralidade anexos.
+         f = soma dos participantes de todos os âmbitos da Tabela 3 (critério do RM039); fs = n.º de acções.
+         Acumulados fecham de Nov para Dez: água 999.313+219, gasóleo 9.288+1.113, electricidade 2.243.748+2.336,
+         águas negras 229.100+45.000, alcoolemia 5.819+40. */
+      nov26: {w:152, ch:98.1, t:26, p:0, f:332, fs:21, i:0, acc:0, accAcum:1, water:238, gas:645, elec:2711,
+            warn:0, gasKg:0, rsuKg:420, rcdKg:15997, blackWaterL:36000, ii:0.14, ifreq:0.63, ig:0.00, id:0.00,
+            waterAcum:999313, gasAcum:9288, elecAcum:2243748},
+      dez26: {w:148, ch:90.48, t:40, p:0, f:115, fs:8, i:0, acc:0, accAcum:1, water:219, gas:1113, elec:2336,
+            warn:0, gasKg:0, blackWaterL:45000, ii:0.13, ifreq:0.62, ig:0.00, id:0.00,
+            waterAcum:999532, gasAcum:10401, elecAcum:2246084}
     };
 
     /* ══ SITUAÇÕES HSE POR MÊS ══
@@ -1945,6 +1919,36 @@
          meta:'08/10 e 21/10 · a cargo da Belo: manutenção do ar-condicionado dos escritórios, retroescavadora (retrovisor e luzes de retaguarda e presença), multifunção avariada (piscas), iluminação das frentes de trabalho'},
         {nome:'Dados do mês', cor:'amber', tag:'Parcial',
          meta:'Só 1 a 15/10 · checklist HSE, consumo de água, incidentes e sinistralidade sem fonte — por preencher com o RM 041'}
+      ],
+      nov26: [
+        {nome:'Retroescavadora e multifunção', cor:'red', tag:'Retro paralisada',
+         meta:'Decisão de 18/11 (acta Nº 127) · retroescavadora paralisada até à correcção do retrovisor, das luzes de retaguarda e da luz de presença · multifunção avariada, com os piscas por corrigir · item 5.6 não conforme na checklist'},
+        {nome:'Diálogos Diários de Segurança (DDS)', cor:'green', tag:'Realizados',
+         meta:'Novembro 2026 · 5 sessões, 305 participantes · 06/11 Novembro Azul – cancro da próstata · 09/11 Ginástica laboral · 10/11 Chamada de atenção · 13/11 Uso de álcool e drogas'},
+        {nome:'Controlo de alcoolemia', cor:'green', tag:'Realizado',
+         meta:'Novembro 2026 · 26 testes, todos negativos (0,00)'},
+        {nome:'Resíduos e águas negras', cor:'green', tag:'Com manifesto',
+         meta:'Novembro 2026 · águas negras 36.000 L (Chetete) · RCD 15.997 kg (reaproveitamento) · RSU 420 kg'},
+        {nome:'Interacção com a comunidade e visitas', cor:'green', tag:'Realizada',
+         meta:'13/11 · visitas da Região Militar Centro (6) e do Ministério da Defesa (6) · 19/11 · inquérito aos motoqueiros junto à obra sobre poeira e ruído (5)'}
+      ],
+      dez26: [
+        {nome:'Retroescavadora e multifunção', cor:'red', tag:'Não resolvido',
+         meta:'16/12 (acta Nº 129) · retroescavadora paralisada desde 18/11, sem data para a correcção · multifunção avariada, sem piscas · a Belo deve indicar a data até 13/01/2027'},
+        {nome:'Água potável: análise e filtros', cor:'red', tag:'Em atraso',
+         meta:'Última colheita para análise a 21/08/2026 (periodicidade de dois em dois meses) · última substituição dos filtros a 23/07/2026 · itens 3.11 e 3.12 não conformes'},
+        {nome:'Simulacro', cor:'amber', tag:'Adiado',
+         meta:'O simulacro de 16/12/2026 não se realizou e passou para Janeiro de 2027 · último realizado a 29/09/2026 · item 4.4 não conforme'},
+        {nome:'Extintores', cor:'amber', tag:'Em aberto',
+         meta:'Extintores 1 a 4 com a manutenção vencida · extintores 15 e 18 com o manómetro descalibrado · item 5.3 não conforme'},
+        {nome:'Diálogos Diários de Segurança (DDS)', cor:'green', tag:'Realizados',
+         meta:'11/12/2026 · 1 sessão, 88 participantes (Belo) · Importância do descanso'},
+        {nome:'Controlo de alcoolemia', cor:'green', tag:'Realizado',
+         meta:'10/12/2026 · 40 testes, todos negativos (0,00)'},
+        {nome:'Remoção de águas negras', cor:'green', tag:'Com manifesto',
+         meta:'08/12/2026 · 45.000 L (Chetete) · Depósito do Sacaála'},
+        {nome:'Interacção com a comunidade e visitas', cor:'green', tag:'Realizada',
+         meta:'01/12 · visita dos técnicos da Unitel (8) · 09/12 · visita da equipa do Ministério da Defesa (9) · 16/12 · inquérito às vendedeiras junto à obra (5)'}
       ]
     };
 
@@ -2008,6 +2012,14 @@
       out26: [
         ['Belo Empreendimentos', 100], ['GUEMAKAL (Belo)', 10], ['VAMED', 8], ['Solução Frio (Belo)', 5],
         ['Prefangol (Belo)', 3], ['Camicuti', 3], ['Dar Angola', 1], ['CEM (Belo)', 0]
+      ],
+      nov26: [
+        ['Belo Empreendimentos', 108], ['FAA', 21], ['VAMED', 10], ['Solução Frio (Belo)', 4], ['Prefangol (Belo)', 3],
+        ['GUEMAKAL (Belo)', 3], ['Dar Angola', 1], ['CIPTOP (Belo)', 1], ['Afrilim', 1], ['CEM (Belo)', 0], ['Camicuti', 0]
+      ],
+      dez26: [
+        ['Belo Empreendimentos', 112], ['FAA', 14], ['VAMED', 10], ['Prefangol (Belo)', 5], ['GUEMAKAL (Belo)', 4],
+        ['Dar Angola', 1], ['CIPTOP (Belo)', 1], ['Afrilim', 1], ['CEM (Belo)', 0], ['Camicuti', 0]
       ]
     };
 
@@ -2097,6 +2109,36 @@
           14: 'Controlo de alcoolemia · 20 testes, 0 positivos',
           15: 'Controlo de alcoolemia · 20 testes, 0 positivos',
           21: 'Reunião Semanal HSE Nº 125'
+        };
+        return [day, null, null, notes[day]];
+      }),
+      nov26: Array.from({length:30}, (_, i) => {
+        const day = i + 1;
+        const notes = {
+          4: 'Reunião Semanal HSE Nº 126',
+          5: 'Remoção de águas negras',
+          6: 'DDS · Novembro Azul – cancro da próstata',
+          9: 'DDS · Ginástica laboral',
+          10: 'DDS · Chamada de atenção',
+          13: 'DDS · Uso de álcool e drogas · Visita da Região Militar Centro · Visita da equipa do Ministério da Defesa · Entulho',
+          17: 'Inspecção de equipamentos · Quadros Eléctricos',
+          18: 'Reunião Semanal HSE Nº 127 · Formação de acolhimento',
+          19: 'Acção de interacção com a comunidade · Inquérito aos motoqueiros'
+        };
+        return [day, null, null, notes[day]];
+      }),
+      dez26: Array.from({length:31}, (_, i) => {
+        const day = i + 1;
+        const notes = {
+          1: 'Visita dos técnicos da Unitel',
+          2: 'Reunião Semanal HSE Nº 128',
+          7: 'Formação de acolhimento',
+          8: 'Remoção de águas negras · 45.000 L',
+          9: 'Visita da equipa do Ministério da Defesa',
+          10: 'Controlo de alcoolemia · 40 testes, 0 positivos',
+          11: 'DDS · Importância do descanso (88 participantes)',
+          14: 'Quadros Eléctricos · Extintores',
+          16: 'Reunião Semanal HSE Nº 129 · Acção de interacção com a comunidade · Inquérito às vendedeiras · Simulacro não realizado'
         };
         return [day, null, null, notes[day]];
       })
@@ -2202,6 +2244,7 @@
 
       updateCharts(m);
       renderCompanies(m);
+      renderOperacional(m);
       renderCalendar(m);
       renderActas(m);
       renderSituacoes(m);
@@ -2274,6 +2317,77 @@
       }
     };
 
+    /* Resumo e documentos do mês. Meses sem entrada mostram só os números de data[m]. */
+    const resumoByMonth = {
+      jul: [
+        ['Simulacro de derrame (Nº 05)', '03 Jul 2026'], ['Visita Ministro MINDENACVP', '10 Jul 2026'],
+        ['Acção comunidade · Colégio S. Francisco', '16 Jul 2026'],
+        ['Acidentes acumulados (proj.)', '2'], ['Advertências acumuladas (proj.)', '103']
+      ],
+      nov26: [
+        ['Visita da equipa do Ministério da Defesa', '13 Nov 2026'], ['Retroescavadora paralisada', '18 Nov 2026'],
+        ['Inquérito aos motoqueiros', '19 Nov 2026'], ['Último simulacro', '29 Set 2026'],
+        ['Homens × horas (mês)', '32.832'], ['Homens × horas (acum.)', '1.575.720'],
+        ['Acidentes acumulados (proj.)', '1'], ['Advertências acumuladas (proj.)', '108']
+      ],
+      dez26: [
+        ['Visita dos técnicos da Unitel', '01 Dez 2026'], ['Visita da equipa do Ministério da Defesa', '09 Dez 2026'],
+        ['Inquérito às vendedeiras', '16 Dez 2026'], ['Último simulacro', '29 Set 2026'],
+        ['Homens × horas (mês)', '31.968'], ['Homens × horas (acum.)', '1.607.688'],
+        ['Acidentes acumulados (proj.)', '1'], ['Advertências acumuladas (proj.)', '108']
+      ]
+    };
+    const docsByMonth = {
+      jul: [
+        ['Relatório Mensal HSE Nº 038', 'Julho 2026 · Revisão 01'],
+        ['Simulacro Nº 05', '03 Jul 2026 · Derrame — casa de armazenamento de produtos químicos'],
+        ['Checklist HSE', 'Resultado mensal · 98,1% · Excelente · Fonte: RM 038'],
+        ['Quadro de Sinistralidade', 'Julho 2026 · 0 acidentes mortais · 0 acidentes não mortais · IF 1,39 · II 0,30'],
+        ['Acção com Comunidade', '16 Jul 2026 · Inquérito à direcção do Colégio São Francisco · 6 intervenientes'],
+        ['Resíduos do Mês', 'RCD 570 m³ (reaproveitamento) · RSU 660 kg · incidentes ambientais 0']
+      ],
+      nov26: [
+        ['Relatório Mensal HSE Nº 042', 'Novembro 2026 · Revisão 01'],
+        ['Checklist HSE', 'Resultado mensal · 98,1% · Excelente · Fonte: RM 042'],
+        ['Quadro de Sinistralidade', 'Novembro 2026 · 0 acidentes mortais · 0 acidentes não mortais · IF 0,63 · II 0,14'],
+        ['Acção com Comunidade', '19 Nov 2026 · Inquérito aos motoqueiros · 5 intervenientes'],
+        ['Resíduos do Mês', 'Águas negras 36.000 L · RCD 15.997 kg · RSU 420 kg · incidentes ambientais 0']
+      ],
+      dez26: [
+        ['Relatório Mensal HSE Nº 043', 'Dezembro 2026 · Revisão 01'],
+        ['Checklist HSE', 'Resultado mensal · 90,48% · Satisfatório · Fonte: RM 043'],
+        ['Quadro de Sinistralidade', 'Dezembro 2026 · 0 acidentes mortais · 0 acidentes não mortais · IF 0,62 · II 0,13'],
+        ['Acção com Comunidade', '16 Dez 2026 · Inquérito às vendedeiras · 5 intervenientes'],
+        ['Resíduos do Mês', 'Águas negras 45.000 L · incidentes ambientais 0']
+      ]
+    };
+
+    function renderOperacional(m) {
+      const d = data[m], mes = `${short[m]} ${year[m]}`;
+      const put = (id, t) => { document.getElementById(id).textContent = t; };
+      put('operTitle', `Estaleiro · Dados Operacionais · ${mes}`);
+      put('calendarTitle', `Calendário HSE · ${mes}`);
+      put('resumoTitle', `Resumo · ${mes}`);
+      put('opWorkers', fmt(d.w));
+      const emp = companiesByMonth[m];
+      put('opWorkersSub', emp ? `${emp.filter(e => e[1] > 0).length} entidades com efectivo` : '');
+      const fs = d.fs ?? (m === 'jul' ? 19 : null);
+      put('opTraining', fmt(fs));
+      put('opTrainingSub', `${fmt(d.f)} participantes`);
+      put('opAlcohol', fmt(d.t));
+      put('opAlcoholSub', `${d.p} positivos · ${d.t - d.p} negativos` + (m === 'jul' ? ' · item 1.21 NÃO CONFORME' : ''));
+      const resumo = resumoByMonth[m] || [
+        ['Acidentes (mês)', nv(d.acc)], ['Incid. Ambientais', nv(d.i)], ['Checklist HSE', pct(d.ch)]
+      ];
+      document.getElementById('resumoBody').innerHTML = resumo.map(([a, b]) =>
+        `<div class="break-row"><span>${a}</span><strong>${b}</strong></div>`).join('');
+      const docs = docsByMonth[m] || [];
+      document.getElementById('docsMes').innerHTML = docs.length ? docs.map(([t, p]) =>
+        `<article class="panel doc" style="cursor:default" aria-disabled="true"><h3>${t}</h3><p>${p}</p>`
+        + '<span class="doc-action">Ver aqui</span><span class="doc-download" style="color:var(--amber);font-size:.8em;letter-spacing:.04em;cursor:default">brevemente disponível</span></article>'
+      ).join('') : `<article class="panel doc" style="cursor:default"><h3>Sem documentos publicados para ${mes}</h3></article>`;
+    }
+
     function renderCompanies(m) {
       const rows = companiesByMonth[m] || companiesByMonth.abr;
       const total = rows.reduce((sum, row) => sum + row[1], 0);
@@ -2291,7 +2405,7 @@
 
     function renderCalendar(m) {
       const dayNames = ['SEG','TER','QUA','QUI','SEX','SÁB','DOM'];
-      const monthIndex = ({ mar: 2, abr: 3, mai: 4, jun: 5, jul: 6, ago: 7, set26: 8, out26: 9 }[m] ?? 3);
+      const monthIndex = ({ mar: 2, abr: 3, mai: 4, jun: 5, jul: 6, ago: 7, set26: 8, out26: 9, nov26: 10, dez26: 11 }[m] ?? 3);
       const firstDay = new Date(2026, monthIndex, 1).getDay();
       const mondayOffset = (firstDay + 6) % 7;
       const rows = dailyByMonth[m] || dailyByMonth.abr;
@@ -2337,14 +2451,14 @@
       document.getElementById('calendarLegend').innerHTML = m === 'mar'
         ? '<span class="cal-key peak">>=90% pico</span><span class="cal-key great">85-90%</span><span class="cal-key good">70-85%</span><span class="cal-key sat">Sábado</span>' + checkLegend
         : '<span class="cal-key peak">>=90% pico</span><span class="cal-key great">85-90%</span><span class="cal-key good">70-85%</span><span class="cal-key sat">Sábado</span><span class="cal-key event">Eventos</span>' + checkLegend;
-      document.getElementById('calendarExtraChecks').innerHTML = m === 'jul'
+      document.getElementById('calendarExtraChecks').innerHTML = m !== 'jun' && m !== 'mai'
         ? ''
         : m === 'jun'
         ? '<em class="hse-chip monthly" title="Verificações HSE Junho 2026: 30/06 Quadros Eléctricos · 30/06 Check-list HSE">30/06 Quadros</em><em class="hse-chip monthly" title="Simulacro agendado no relatório mensal">30/06 Simulacro</em>'
         : '<em class="hse-chip monthly" title="Verificações HSE Maio 2026: 31/05 Check-list HSE">31/05 Check</em>';
     }
 
-    const chartLabels = ['Set 25','Out 25','Nov 25','Dez 25','Jan 26','Fev 26','Mar 26','Abr 26','Mai 26','Jun 26','Jul 26','Ago 26','Set 26','Out 26'];
+    const chartLabels = ['Set 25','Out 25','Nov 25','Dez 25','Jan 26','Fev 26','Mar 26','Abr 26','Mai 26','Jun 26','Jul 26','Ago 26','Set 26','Out 26','Nov 26','Dez 26'];
     const chartOptions = {
       responsive: true,
       maintainAspectRatio: false,
@@ -2522,7 +2636,7 @@
     document.getElementById('today').textContent = 'Sistema activo · ' + now.toLocaleDateString('pt-PT');
     setTheme(localStorage.getItem('hse-theme') || 'dark');
     initSiteMap();
-    setMonth('out26');
+    setMonth('dez26');
 
     document.querySelectorAll('#verificacoesSection .vrf-icon-btn').forEach(function(btn){
       btn.addEventListener('click', function(){

@@ -291,6 +291,106 @@
             'Multifunção avariada, com piscas de mudança de direcção por reparar.',
             'Documentação das empresas e do pessoal da segunda fase por rever.'
           ]
+        },
+        {
+          numero: 127, doc: '127/2026', pdf: './actas-pdf/HMRH_Ata_Reuniao_Seguranca_Ambiente_127_2026.pdf', data: '2026-11-18', hora: '10:00 – 11:00',
+          local: 'Obra e sala de reuniões da VAMED WWH',
+          redator: 'VAMED WWH', gestor: '',
+          proxima: { numero: 128, data: '2026-12-02', hora: '10:00' },
+          participantes: [
+            'Leônidas Calheiros — Site Manager Adjunto (VAMED)',
+            'Hendrik Silva — Coordenador HSE (VAMED)',
+            'Faustino dos Santos — HSE (VAMED)',
+            'Leonel Luamba — Diretor Adjunto (Belo Empreendimentos)',
+            'Nelson Segunda — THSE (Belo Empreendimentos)'
+          ],
+          temas: [
+            { n: 1, cat: 'T', texto: 'Retroescavadora paralisada até à correcção do retrovisor, das luzes de retaguarda e da luz de presença; multifunção avariada, com os piscas por corrigir. A Belo não apresentou a data a que se tinha comprometido.', responsavel: 'Belo Empreendimentos' },
+            { n: 2, cat: 'I', texto: 'Visita de campo à obra: não resultaram temas novos.' },
+            { n: 3, cat: 'T', texto: 'Documentação da segunda fase: rever toda a documentação da Belo, das empresas e do pessoal que vão entrar em obra.', responsavel: 'Belo Empreendimentos / HSE VAMED' },
+            { n: 4, cat: 'T', texto: 'Iluminação: continuar a melhorar a iluminação no interior das frentes de trabalho e dos blocos à medida que os trabalhos se intensificam.', responsavel: 'Belo Empreendimentos' },
+            { n: 5, cat: 'T', texto: 'Resíduos perigosos: quantidade ainda aceitável; acordado acompanhar o armazenamento e programar a recolha.', responsavel: 'Belo Empreendimentos / HSE VAMED' },
+            { n: 6, cat: 'I', texto: 'Próxima reunião: n.º 128/2026, a 02/12/2026, na sala de reuniões da VAMED WWH.' }
+          ],
+          boas: [
+            'Elevado nível de organização e limpeza nas frentes de trabalho, incluindo o corte de capim.'
+          ],
+          mas: [
+            'A Belo não apresentou a data de correcção da retroescavadora e da multifunção.'
+          ]
+        }
+      ]
+    },
+    dez26: {
+      rotulo: 'Dezembro 2026',
+      actas: [
+        {
+          numero: 128, doc: '128/2026', pdf: './actas-pdf/HMRH_Ata_Reuniao_Seguranca_Ambiente_128_2026.pdf', data: '2026-12-02', hora: '10:00 – 11:00',
+          local: 'Obra e sala de reuniões da VAMED WWH',
+          redator: 'VAMED WWH', gestor: '',
+          proxima: { numero: 129, data: '2026-12-16', hora: '10:00' },
+          participantes: [
+            'Américo Chicossi — VAMED',
+            'Hendrik Silva — Coordenador HSE (VAMED)',
+            'Faustino dos Santos — HSE (VAMED)',
+            'Leonel Luamba — Diretor Adjunto (Belo Empreendimentos)',
+            'Nelson Segunda — THSE (Belo Empreendimentos)'
+          ],
+          temas: [
+            { n: 1, cat: 'T', texto: 'Retroescavadora: continua paralisada, com retrovisor e luzes por corrigir. Multifunção: continua avariada e sem piscas. A Belo informou que vem de Luanda uma equipa de mecânico e electricista, sem indicar data; deve comunicá-la até 16/12.', responsavel: 'Belo Empreendimentos', prazo: '2026-12-16' },
+            { n: 2, cat: 'I', texto: 'Planeamento quinzenal de 30/11 a 11/12 enviado pela Belo e carregado no Dalux a 27/11.', estado: 'Resolvido' },
+            { n: 3, cat: 'I', texto: 'Visita de campo à obra: não resultaram temas novos.' },
+            { n: 4, cat: 'T', texto: 'Documentação da segunda fase: rever toda a documentação da Belo, das empresas e do pessoal que vão entrar em obra.', responsavel: 'Belo Empreendimentos / HSE VAMED' },
+            { n: 5, cat: 'T', texto: 'Iluminação: continuar a melhorar a iluminação no interior das frentes de trabalho e dos blocos à medida que os trabalhos se intensificam.', responsavel: 'Belo Empreendimentos' },
+            { n: 6, cat: 'T', texto: 'Resíduos perigosos: quantidade ainda aceitável; acordado acompanhar o armazenamento e programar a recolha.', responsavel: 'Belo Empreendimentos / HSE VAMED' },
+            { n: 7, cat: 'T', texto: 'Plataforma elevatória: tratar e pintar a estrutura para evitar a corrosão.', responsavel: 'Belo Empreendimentos' },
+            { n: 8, cat: 'I', texto: 'Próxima reunião: n.º 129/2026, a 16/12/2026, na sala de reuniões da VAMED WWH.' }
+          ],
+          boas: [
+            'Elevado nível de organização e limpeza nas frentes de trabalho, incluindo o corte de capim.',
+            'Planeamento quinzenal de 30/11 a 11/12 entregue pela Belo e carregado no Dalux a tempo.'
+          ],
+          mas: [
+            'Retroescavadora paralisada desde 18/11, sem data para a correcção.',
+            'Multifunção continua avariada e sem piscas.'
+          ]
+        },
+        {
+          numero: 129, doc: '129/2026', data: '2026-12-16', hora: '10:00 – 11:00',
+          local: 'Obra e sala de reuniões da VAMED WWH',
+          redator: 'VAMED WWH', gestor: '',
+          proxima: { numero: 130, data: '2027-01-13', hora: '10:00' },
+          participantes: [
+            'Isalino Lucala — Supervisor (FAA)',
+            'Joseph Amaral — Engenheiro Civil (VAMED)',
+            'Hendrik Silva — Coordenador HSE (VAMED)',
+            'Juarês Manico — Coordenador Ambientalista (VAMED)',
+            'José Bastos — Administrativo (VAMED)',
+            'Faustino dos Santos — HSE (VAMED)',
+            'Leonel Luamba — Diretor Adjunto (Belo Empreendimentos)',
+            'Quintino Vilombo — Técnico HSE (Belo Empreendimentos)',
+            'António Diogo — Construção Civil (Belo Empreendimentos)',
+            'Manuel Trindade — Guemakal'
+          ],
+          temas: [
+            { n: 1, cat: 'T', texto: 'Retroescavadora: mantém-se paralisada até à correcção do retrovisor e das luzes. Multifunção: continua avariada e sem piscas. A Belo deve indicar a data até 13/01/2027.', responsavel: 'Belo Empreendimentos', prazo: '2027-01-13' },
+            { n: 2, cat: 'T', texto: 'Filtragem da água potável: fazer a manutenção do sistema. Última substituição dos filtros a 23/07/2026.', responsavel: 'Belo Empreendimentos / HSE VAMED' },
+            { n: 3, cat: 'T', texto: 'Potabilidade da água: fazer a análise. Última recolha a 21/08/2026; a periodicidade é de dois em dois meses.', responsavel: 'Belo Empreendimentos / HSE VAMED' },
+            { n: 4, cat: 'T', texto: 'Simulacro: o de 16/12/2026 não se realizou e ficou para Janeiro de 2027. Último realizado a 29/09/2026.', responsavel: 'HSE VAMED' },
+            { n: 5, cat: 'T', texto: 'Documentação da segunda fase: rever toda a documentação da Belo, das empresas e do pessoal que vão entrar em obra.', responsavel: 'Belo Empreendimentos / HSE VAMED' },
+            { n: 6, cat: 'T', texto: 'Iluminação: continuar a melhorar a iluminação no interior das frentes de trabalho e dos blocos à medida que os trabalhos se intensificam.', responsavel: 'Belo Empreendimentos' },
+            { n: 7, cat: 'T', texto: 'Resíduos perigosos: quantidade ainda aceitável; acordado acompanhar o armazenamento e programar a recolha.', responsavel: 'Belo Empreendimentos / HSE VAMED' },
+            { n: 8, cat: 'T', texto: 'Plataforma elevatória: melhorar o aspecto e pintar a estrutura para evitar a corrosão.', responsavel: 'Belo Empreendimentos' },
+            { n: 9, cat: 'I', texto: 'Próxima reunião: n.º 130/2027, a 13/01/2027, na sala de reuniões da VAMED WWH.' }
+          ],
+          boas: [
+            'Elevado nível de organização e limpeza nas frentes de trabalho, incluindo o corte de capim.'
+          ],
+          mas: [
+            'Retroescavadora paralisada desde 18/11, sem data para a correcção.',
+            'Multifunção continua avariada e sem piscas.',
+            'Simulacro de 16/12 adiado para Janeiro de 2027 e análise da água em atraso.'
+          ]
         }
       ]
     }
