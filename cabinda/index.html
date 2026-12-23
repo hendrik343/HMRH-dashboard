@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HSE Dashboard — HMRC · Hospital Militar Regional de Cabinda</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
@@ -51,34 +51,20 @@ body::after{
 .wrap{position:relative;z-index:1;padding:18px;max-width:1640px;margin:0 auto;}
 
 /* ══ HEADER ══ */
-header{
-  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;row-gap:14px;
-  padding:20px 28px;
-  background:linear-gradient(135deg,#0D070A 0%,#18072B 100%);
-  border:1px solid rgba(191,95,255,.4);
-  border-radius:20px;margin-bottom:16px;
-  position:relative;overflow:hidden;
-  box-shadow:0 0 60px rgba(191,95,255,.12),inset 0 1px 0 rgba(255,255,255,.05);
-}
-header::before{
-  content:'';position:absolute;top:0;left:0;right:0;height:3px;
-  background:linear-gradient(90deg,var(--violet),var(--pink),var(--blue),var(--violet),var(--pink));
-  background-size:400% 100%;animation:rainbowSlide 5s linear infinite;
-}
 @keyframes rainbowSlide{0%{background-position:0%}100%{background-position:400%}}
 .h-title{
   font-size:22px;font-weight:800;letter-spacing:-.5px;
   background:linear-gradient(135deg,#fff 0%,var(--violet) 50%,var(--pink) 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;
 }
-.h-sub{font-size:11px;color:var(--muted);font-family:'JetBrains Mono',monospace;margin-top:4px;letter-spacing:.8px;}
+.h-sub{font-size:11px;color:var(--muted);font-family:'Roboto, Arial, sans-serif',monospace;margin-top:4px;letter-spacing:.8px;}
 .h-right{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:flex-end;}
 .live-badge{
   display:flex;align-items:center;gap:7px;
   background:rgba(191,95,255,.10);border:1px solid rgba(191,95,255,.45);
   border-radius:20px;padding:7px 15px;
   font-size:11px;font-weight:700;color:var(--violet);
-  font-family:'JetBrains Mono',monospace;
+  font-family:'Roboto, Arial, sans-serif',monospace;
   box-shadow:0 0 20px rgba(191,95,255,.2);letter-spacing:.5px;
 }
 .live-dot{width:8px;height:8px;background:var(--violet);border-radius:50%;box-shadow:0 0 10px var(--violet);animation:pulse 1.4s ease-in-out infinite;}
@@ -86,7 +72,7 @@ header::before{
 .period-pill{
   background:rgba(191,95,255,.08);border:1px solid rgba(191,95,255,.35);
   border-radius:10px;padding:7px 16px;font-size:12px;
-  color:var(--violet);font-family:'JetBrains Mono',monospace;font-weight:700;
+  color:var(--violet);font-family:'Roboto, Arial, sans-serif',monospace;font-weight:700;
 }
 .month-toggle{display:flex;flex-wrap:wrap;justify-content:flex-end;max-width:760px;background:rgba(255,255,255,.04);border:1px solid var(--border2);border-radius:12px;padding:4px;gap:4px;}
 .mbtn{padding:7px 13px;border-radius:9px;border:none;background:transparent;color:var(--muted);font-family:'Syne',sans-serif;font-size:10px;font-weight:700;cursor:pointer;transition:all .25s;letter-spacing:.5px;}
@@ -97,7 +83,7 @@ header::before{
 .marca{height:44px;width:auto;flex:none;align-self:flex-start;}
 .theme-dark .marca{content:url('./vamed-wwh-logo-dark.png');}
 @media(max-width:640px){.marca{height:32px;}}
-.site-switcher{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.03);border:1px solid var(--border2);border-radius:16px;padding:6px;font-family:'JetBrains Mono',monospace;box-shadow:inset 0 1px 0 rgba(255,255,255,.04), 0 4px 14px rgba(0,0,0,.25);}
+.site-switcher{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.03);border:1px solid var(--border2);border-radius:16px;padding:6px;font-family:'Roboto, Arial, sans-serif',monospace;box-shadow:inset 0 1px 0 rgba(255,255,255,.04), 0 4px 14px rgba(0,0,0,.25);}
 .site-switcher-label{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:800;padding:0 12px 0 10px;border-right:1px solid var(--border2);margin-right:4px;white-space:nowrap;}
 .site-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;min-height:44px;border-radius:12px;text-decoration:none;color:var(--muted);font-family:'Syne',sans-serif;font-size:12px;font-weight:900;letter-spacing:.8px;text-transform:uppercase;transition:all .25s ease;will-change:transform;}
 .site-btn:hover{color:#fff;background:rgba(255,255,255,.06);transform:translateY(-1px);box-shadow:0 4px 16px rgba(0,0,0,.3);}
@@ -121,7 +107,7 @@ header::before{
 .kcard.blue::after  {background:var(--blue);  box-shadow:0 0 14px var(--blue);}
 .kcard.pink::after  {background:var(--pink);  box-shadow:0 0 14px var(--pink);}
 @keyframes riseUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
-.klbl{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:var(--muted);margin-bottom:10px;font-family:'JetBrains Mono',monospace;}
+.klbl{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:var(--muted);margin-bottom:10px;font-family:'Roboto, Arial, sans-serif',monospace;}
 .kval{font-size:32px;font-weight:800;letter-spacing:-1.5px;line-height:1;}
 .kcard.lime  .kval{color:var(--lime);  text-shadow:0 0 24px rgba(57,255,20,.6);}
 .kcard.cyan  .kval{color:var(--cyan);  text-shadow:0 0 24px rgba(0,245,255,.6);}
@@ -129,7 +115,7 @@ header::before{
 .kcard.violet .kval{color:var(--violet);text-shadow:0 0 24px rgba(191,95,255,.6);}
 .kcard.blue  .kval{color:var(--blue);  text-shadow:0 0 24px rgba(30,144,255,.6);}
 .kcard.pink  .kval{color:var(--pink);  text-shadow:0 0 24px rgba(255,45,120,.6);}
-.kdelta{font-size:10px;font-weight:700;margin-top:9px;font-family:'JetBrains Mono',monospace;}
+.kdelta{font-size:10px;font-weight:700;margin-top:9px;font-family:'Roboto, Arial, sans-serif',monospace;}
 .up{color:var(--green);}
 .dn{color:var(--red);}
 .flat{color:var(--muted);}
@@ -140,11 +126,11 @@ header::before{
 /* ══ MAP CARD ══ */
 .map-card{background:var(--surf);border:1px solid rgba(191,95,255,.22);border-radius:18px;overflow:hidden;}
 .ch{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--border);background:rgba(255,255,255,.02);}
-.ctitle{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:var(--muted);font-family:'JetBrains Mono',monospace;display:flex;align-items:center;gap:9px;}
+.ctitle{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:var(--muted);font-family:'Roboto, Arial, sans-serif',monospace;display:flex;align-items:center;gap:9px;}
 .cdot{width:9px;height:9px;border-radius:50%;}
 #map{height:190px;width:100%;background:#07080D;}
 .leaflet-container{background:#07080D !important;font-family:'Syne',sans-serif;}
-.leaflet-control-attribution{background:rgba(7,8,13,.72)!important;color:var(--muted)!important;font-family:'JetBrains Mono',monospace!important;font-size:8px!important;padding:1px 5px!important;}
+.leaflet-control-attribution{background:rgba(7,8,13,.72)!important;color:var(--muted)!important;font-family:'Roboto, Arial, sans-serif',monospace!important;font-size:8px!important;padding:1px 5px!important;}
 .leaflet-control-attribution a{color:var(--cyan)!important;}
 body.theme-light .leaflet-control-attribution{background:rgba(255,255,255,.78)!important;}
 
@@ -156,19 +142,19 @@ body.theme-light .leaflet-control-attribution{background:rgba(255,255,255,.78)!i
 .scard.cab{background:linear-gradient(135deg,#130A22,#1C0D30);border-color:rgba(191,95,255,.3);}
 .scard.cab::before{background:var(--violet);box-shadow:0 0 16px var(--violet);}
 .sname{font-size:13px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;}
-.scode{font-family:'JetBrains Mono',monospace;font-size:10px;padding:3px 10px;border-radius:6px;font-weight:700;}
+.scode{font-family:'Roboto, Arial, sans-serif',monospace;font-size:10px;padding:3px 10px;border-radius:6px;font-weight:700;}
 .cab .scode{background:rgba(191,95,255,.12);color:var(--violet);border:1px solid rgba(191,95,255,.3);}
 .smets{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
 .smet{text-align:center;padding:9px 4px;background:rgba(0,0,0,.25);border-radius:12px;}
 .smv{font-size:19px;font-weight:800;letter-spacing:-.5px;}
-.sml{font-size:8px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-family:'JetBrains Mono',monospace;margin-top:3px;}
-.smd{font-size:9px;font-family:'JetBrains Mono',monospace;margin-top:3px;font-weight:700;}
+.sml{font-size:8px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-family:'Roboto, Arial, sans-serif',monospace;margin-top:3px;}
+.smd{font-size:9px;font-family:'Roboto, Arial, sans-serif',monospace;margin-top:3px;font-weight:700;}
 .month-breakdown{border-radius:16px;padding:18px;background:linear-gradient(135deg,#130720,#1C0D30);border:1px solid rgba(191,95,255,.15);}
-.mb-title{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-family:'JetBrains Mono',monospace;margin-bottom:12px;}
+.mb-title{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-family:'Roboto, Arial, sans-serif',monospace;margin-bottom:12px;}
 .mb-row{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.04);}
 .mb-row:last-child{border-bottom:none;}
-.mb-label{font-size:10px;color:var(--muted);font-family:'JetBrains Mono',monospace;}
-.mb-val{font-size:12px;font-weight:700;font-family:'JetBrains Mono',monospace;color:var(--violet);}
+.mb-label{font-size:10px;color:var(--muted);font-family:'Roboto, Arial, sans-serif',monospace;}
+.mb-val{font-size:12px;font-weight:700;font-family:'Roboto, Arial, sans-serif',monospace;color:var(--violet);}
 
 /* ══ CHARTS ROW ══ */
 .charts-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px;}
@@ -180,18 +166,18 @@ body.theme-light .leaflet-control-attribution{background:rgba(255,255,255,.78)!i
 .bot-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
 .tcard{background:var(--surf);border:1px solid var(--border);border-radius:16px;overflow:hidden;}
 table{width:100%;border-collapse:collapse;}
-th{padding:10px 14px;font-size:9px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-family:'JetBrains Mono',monospace;font-weight:600;text-align:left;background:rgba(255,255,255,.025);border-bottom:1px solid var(--border);}
-td{padding:10px 14px;font-size:11px;border-bottom:1px solid rgba(255,255,255,.04);font-family:'JetBrains Mono',monospace;color:#BEC8DA;}
+th{padding:10px 14px;font-size:9px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-family:'Roboto, Arial, sans-serif',monospace;font-weight:600;text-align:left;background:rgba(255,255,255,.025);border-bottom:1px solid var(--border);}
+td{padding:10px 14px;font-size:11px;border-bottom:1px solid rgba(255,255,255,.04);font-family:'Roboto, Arial, sans-serif',monospace;color:#BEC8DA;}
 tr:last-child td{border-bottom:none;}
 tr:hover td{background:rgba(255,255,255,.025);}
-.badge{padding:3px 10px;border-radius:20px;font-size:9px;font-weight:700;font-family:'JetBrains Mono',monospace;}
+.badge{padding:3px 10px;border-radius:20px;font-size:9px;font-weight:700;font-family:'Roboto, Arial, sans-serif',monospace;}
 .badge.up  {background:rgba(0,255,159,.14);color:var(--green);border:1px solid rgba(0,255,159,.3);}
 .badge.dn  {background:rgba(255,45,85,.14); color:var(--red);  border:1px solid rgba(255,45,85,.3);}
 .badge.flat{background:rgba(107,118,148,.12);color:var(--muted);border:1px solid rgba(107,118,148,.2);}
 .badge.zero{background:rgba(0,255,159,.1); color:var(--green);border:1px solid rgba(0,255,159,.25);}
 
 /* ══ FOOTER ══ */
-footer{margin-top:16px;padding:14px 22px;background:var(--surf);border:1px solid var(--border);border-radius:14px;display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--muted);font-family:'JetBrains Mono',monospace;}
+footer{margin-top:16px;padding:14px 22px;background:var(--surf);border:1px solid var(--border);border-radius:14px;display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--muted);font-family:'Roboto, Arial, sans-serif',monospace;}
 
 /* Leaflet popup */
 .leaflet-popup-content-wrapper{background:#0E1016 !important;border:1px solid rgba(191,95,255,.4) !important;border-radius:16px !important;box-shadow:0 10px 50px rgba(0,0,0,.7),0 0 40px rgba(191,95,255,.15) !important;color:#fff !important;font-family:'Syne',sans-serif !important;}
@@ -200,7 +186,7 @@ footer{margin-top:16px;padding:14px 22px;background:var(--surf);border:1px solid
 .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
 .pkpi{text-align:center;background:rgba(255,255,255,.05);border-radius:10px;padding:9px;}
 .pkv{font-size:22px;font-weight:800;}
-.pkl{font-size:8px;color:#6B7694;text-transform:uppercase;letter-spacing:1px;font-family:'JetBrains Mono',monospace;margin-top:3px;}
+.pkl{font-size:8px;color:#6B7694;text-transform:uppercase;letter-spacing:1px;font-family:'Roboto, Arial, sans-serif',monospace;margin-top:3px;}
 
 ::-webkit-scrollbar{width:4px;}
 ::-webkit-scrollbar-thumb{background:rgba(191,95,255,.3);border-radius:4px;}
@@ -208,7 +194,7 @@ footer{margin-top:16px;padding:14px 22px;background:var(--surf);border:1px solid
 /* ══ WORKFORCE SECTION ══ */
 .wf-divider{display:flex;align-items:center;gap:16px;margin:28px 0 16px;}
 .wf-div-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(191,95,255,.4),transparent);}
-.wf-div-label{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:2.2px;color:var(--violet);font-family:'JetBrains Mono',monospace;white-space:nowrap;padding:5px 14px;border:1px solid rgba(191,95,255,.3);border-radius:20px;background:rgba(191,95,255,.06);text-shadow:0 0 18px rgba(191,95,255,.5);}
+.wf-div-label{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:2.2px;color:var(--violet);font-family:'Roboto, Arial, sans-serif',monospace;white-space:nowrap;padding:5px 14px;border:1px solid rgba(191,95,255,.3);border-radius:20px;background:rgba(191,95,255,.06);text-shadow:0 0 18px rgba(191,95,255,.5);}
 .kcard.orange{background:linear-gradient(145deg,#1C0A00,#2A1200);border:1px solid rgba(255,107,0,.35);box-shadow:0 0 35px rgba(255,107,0,.12);}
 .kcard.orange::after{background:var(--orange);box-shadow:0 0 14px var(--orange);}
 .kcard.orange .kval{color:var(--orange);text-shadow:0 0 24px rgba(255,107,0,.6);}
@@ -220,20 +206,20 @@ footer{margin-top:16px;padding:14px 22px;background:var(--surf);border:1px solid
 .wf-donut-body{padding:12px;height:220px;position:relative;}
 .wf-cal-inner{padding:10px 12px 12px;}
 .cal-grid-header{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:5px;}
-.cal-dlbl{text-align:center;font-size:8px;font-weight:700;letter-spacing:.8px;font-family:'JetBrains Mono',monospace;color:var(--muted);padding:3px 0;}
+.cal-dlbl{text-align:center;font-size:8px;font-weight:700;letter-spacing:.8px;font-family:'Roboto, Arial, sans-serif',monospace;color:var(--muted);padding:3px 0;}
 .cal-dlbl.sat{color:rgba(255,208,0,.55);}
 .cal-dlbl.sun{color:rgba(255,45,85,.45);}
 .cal-grid-body{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;}
 .cal-cell{min-height:48px;border-radius:7px;padding:5px 4px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;position:relative;cursor:default;transition:transform .18s,box-shadow .18s;border:1px solid rgba(255,255,255,.06);}
 .cal-cell:hover:not(.empty){transform:translateY(-1px);z-index:2;box-shadow:0 4px 18px rgba(0,0,0,.36);}
-.cc-day{font-size:10px;font-weight:700;font-family:'JetBrains Mono',monospace;line-height:1;}
-.cc-pct{font-size:6.5px;font-family:'JetBrains Mono',monospace;margin-top:1px;opacity:.9;letter-spacing:.2px;}
+.cc-day{font-size:10px;font-weight:700;font-family:'Roboto, Arial, sans-serif',monospace;line-height:1;}
+.cc-pct{font-size:6.5px;font-family:'Roboto, Arial, sans-serif',monospace;margin-top:1px;opacity:.9;letter-spacing:.2px;}
 .cc-events{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin-top:3px;width:100%;}
-.cc-event{max-width:100%;padding:2px 4px;border-radius:5px;font-size:6.5px;font-weight:800;line-height:1;font-family:'JetBrains Mono',monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#F7FBFF;background:rgba(191,95,255,.28);border:1px solid rgba(191,95,255,.44);}
+.cc-event{max-width:100%;padding:2px 4px;border-radius:5px;font-size:6.5px;font-weight:800;line-height:1;font-family:'Roboto, Arial, sans-serif',monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#F7FBFF;background:rgba(191,95,255,.28);border:1px solid rgba(191,95,255,.44);}
 .mbtn.mbtn-partial{border:1px dashed rgba(255,208,0,.35);}
 .cc-event.event{background:rgba(0,245,255,.14);border-color:rgba(0,245,255,.42);color:var(--cyan);}
 .cal-cell.workday{background:rgba(191,95,255,.08);border-color:rgba(191,95,255,.2);}
-.mes-aviso{margin:0 0 14px;padding:10px 14px;border-radius:12px;border:1px dashed rgba(255,208,0,.45);background:rgba(255,208,0,.06);color:var(--amber);font-family:'JetBrains Mono',monospace;font-size:11px;display:none}
+.mes-aviso{margin:0 0 14px;padding:10px 14px;border-radius:12px;border:1px dashed rgba(255,208,0,.45);background:rgba(255,208,0,.06);color:var(--amber);font-family:'Roboto, Arial, sans-serif',monospace;font-size:11px;display:none}
 .cc-event.monthly{background:rgba(255,208,0,.18);border-color:rgba(255,208,0,.44);color:var(--amber);}
 .cal-cell.has-checks{border-color:rgba(191,95,255,.46);box-shadow:inset 0 0 0 1px rgba(191,95,255,.16);}
 .cal-cell.empty{background:transparent;border-color:transparent;pointer-events:none;}
@@ -244,7 +230,7 @@ footer{margin-top:16px;padding:14px 22px;background:var(--surf);border:1px solid
 .cal-cell.great{background:rgba(191,95,255,.22);border-color:rgba(191,95,255,.42);}
 .cal-cell.peak{background:rgba(191,95,255,.35);border-color:rgba(191,95,255,.55);}
 .cal-legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:11px;}
-.cal-leg{display:flex;align-items:center;gap:5px;font-size:7.5px;font-family:'JetBrains Mono',monospace;color:var(--muted);}
+.cal-leg{display:flex;align-items:center;gap:5px;font-size:7.5px;font-family:'Roboto, Arial, sans-serif',monospace;color:var(--muted);}
 .cal-leg-sq{width:9px;height:9px;border-radius:3px;flex-shrink:0;}
 .wf-table-card{overflow-y:auto;max-height:355px;}
 .wf-table-card::-webkit-scrollbar{width:3px;}
@@ -257,7 +243,7 @@ footer{margin-top:16px;padding:14px 22px;background:var(--surf);border:1px solid
 
 /* ══ HSE TOPICS PANEL ══ */
 .topics-panel{padding:14px 16px 16px;border-top:1px solid var(--border);}
-.topics-title{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.8px;color:var(--muted);font-family:'JetBrains Mono',monospace;margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+.topics-title{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.8px;color:var(--muted);font-family:'Roboto, Arial, sans-serif',monospace;margin-bottom:12px;display:flex;align-items:center;gap:8px;}
 .topics-title::before{content:'';display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--violet);box-shadow:0 0 8px var(--violet);flex-shrink:0;}
 .topic-item{display:flex;flex-direction:column;gap:5px;padding:11px 13px;border-radius:12px;margin-bottom:9px;position:relative;transition:transform .2s;cursor:default;}
 .topic-item:last-child{margin-bottom:0;}
@@ -266,11 +252,11 @@ footer{margin-top:16px;padding:14px 22px;background:var(--surf);border:1px solid
 .topic-item.resolved{background:rgba(0,255,159,.06);border:1px solid rgba(0,255,159,.18);border-left:3px solid var(--green);}
 .topic-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;}
 .topic-name{font-size:11px;font-weight:700;color:var(--txt);line-height:1.35;flex:1;}
-.topic-status{font-size:8px;font-weight:700;font-family:'JetBrains Mono',monospace;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;}
+.topic-status{font-size:8px;font-weight:700;font-family:'Roboto, Arial, sans-serif',monospace;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;}
 .topic-status.unresolved{background:rgba(255,45,85,.15);color:var(--red);border:1px solid rgba(255,45,85,.3);}
 .topic-status.resolved{background:rgba(0,255,159,.12);color:var(--green);border:1px solid rgba(0,255,159,.28);}
 .topic-meta{display:flex;gap:10px;flex-wrap:wrap;}
-.tmeta{font-size:8.5px;font-family:'JetBrains Mono',monospace;color:var(--muted);display:flex;align-items:center;gap:4px;}
+.tmeta{font-size:8.5px;font-family:'Roboto, Arial, sans-serif',monospace;color:var(--muted);display:flex;align-items:center;gap:4px;}
 .tmeta-dot{width:4px;height:4px;border-radius:50%;background:var(--muted);flex-shrink:0;}
 
 /* ══ FOTOS DAS SITUAÇÕES HSE ══ */
@@ -285,7 +271,7 @@ flex-direction:column;gap:14px;background:rgba(3,5,10,.93);padding:24px;backdrop
 .lightbox img{max-width:min(1100px,92vw);max-height:78vh;width:auto;height:auto;border-radius:12px;
 border:1px solid rgba(255,255,255,.16);}
 .lightbox-cap{max-width:min(1100px,92vw);text-align:center;color:#fff;font-size:12.5px;line-height:1.6;
-font-family:'JetBrains Mono',monospace;}
+font-family:'Roboto, Arial, sans-serif',monospace;}
 .lightbox-cap span{display:block;color:#8a93a8;font-size:11px;margin-top:4px;}
 .lightbox-close{position:absolute;top:18px;right:20px;width:40px;height:40px;border-radius:50%;
 border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;font-size:20px;
@@ -301,9 +287,9 @@ cursor:pointer;display:flex;align-items:center;justify-content:center;}
 
 /* Waste bar */
 .waste-bar{margin-top:14px;padding:0 14px 14px;}
-.wb-title{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.4px;color:var(--muted);font-family:'JetBrains Mono',monospace;margin-bottom:10px;}
+.wb-title{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.4px;color:var(--muted);font-family:'Roboto, Arial, sans-serif',monospace;margin-bottom:10px;}
 .wb-item{margin-bottom:10px;}
-.wb-row{display:flex;justify-content:space-between;font-size:10px;font-family:'JetBrains Mono',monospace;color:var(--muted);margin-bottom:5px;}
+.wb-row{display:flex;justify-content:space-between;font-size:10px;font-family:'Roboto, Arial, sans-serif',monospace;color:var(--muted);margin-bottom:5px;}
 .wb-bar{height:6px;border-radius:3px;background:rgba(255,255,255,.06);}
 .wb-fill{height:100%;border-radius:3px;}
 
@@ -324,11 +310,6 @@ body.theme-light::before{
   opacity:.6;
 }
 body.theme-light::after{opacity:.45;}
-body.theme-light header{
-  background:linear-gradient(135deg,#FFFFFF 0%,#F3EAFE 100%);
-  border-color:rgba(191,95,255,.24);
-  box-shadow:0 18px 60px rgba(21,32,54,.08),inset 0 1px 0 rgba(255,255,255,.85);
-}
 body.theme-light .h-title{background:linear-gradient(135deg,#111827 0%,var(--violet) 52%,var(--pink) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
 body.theme-light .site-switcher,
 body.theme-light .month-toggle,
@@ -384,93 +365,91 @@ body.theme-light .hp-dval{color:#111827;}
 body.theme-light .hp-banner .hp-title{color:#fff;}
 body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
 </style>
+<link rel="stylesheet" href="./look.css">
 </head>
 <body class="theme-light">
-<div class="wrap">
+  <aside class="lado" id="lado" aria-label="Menu">
+    <div class="lado-marca"><img src="./vamed-wwh-logo-dark.png" alt="VAMED + WWH"></div>
+    <nav>
+      <h2>Obra</h2>
+      <a href="#visao"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg><span>Visão geral</span></a>
+      <a href="#efectivo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 5a3.5 3.5 0 010 6.5M18 14.5c2.200.8 3.500 2.700 3.500 5.500"/></svg><span>Efectivo</span></a>
+      <a href="#situacoes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17v.1"/></svg><span>Situações HSE</span></a>
+      <h2>Segurança</h2>
+      <a href="#checklist"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.500 13l2.500 2.500 4.500-5"/></svg><span>Checklist mensal</span></a>
+      <a href="#calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span>Calendário HSE</span></a>
+      <a href="#hse-plano-section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7"/></svg><span>Plano de verificações</span></a>
+      <h2>Análise</h2>
+      <a href="#indicadores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span>Indicadores</span></a>
+      <a href="#ambiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 9 11 5 20 4c0 9-4 15-12 15M5 21c1-5 4-8 8-10"/></svg><span>Consumos ambientais</span></a>
+      <a href="#licencas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.500L7.500 21l4.500-2.500 4.500 2.500-1.500-7.500"/></svg><span>Licenças</span></a>
+      <a href="#documentos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg><span>Documentos</span></a>
+    </nav>
+    <div class="lado-obra" aria-hidden="true"><svg viewBox="0 0 232 130"><path d="M0 129.500h232M14 129V84h66v45M14 99h66M14 114h66M30 84v45M47 84v45M63 84v45M92 129V58h74v71M92 72h74M92 86h74M92 100h74M92 114h74M110 58v71M129 58v71M148 58v71M123 46h12M129 40v12M178 129V20h8v109M178 32l8 12-8 12 8 12-8 12 8 12-8 12 8 12M100 20h122M182 6L108 20M182 6l36 14M182 6v14M116 20v20M212 20v10h8V20"/></svg></div>
+  </aside>
+  <button class="veu" id="veu" type="button" aria-label="Fechar menu"></button>
+<div class="page">
 
 <!-- HEADER -->
-<header>
-  <div>
-    <div class="h-title">HSE DASHBOARD · Hospital Militar Regional de Cabinda</div>
-    <div class="h-sub">HMRC &nbsp;·&nbsp; N.º Obra: 12DC – DEI/SV/2021 &nbsp;|&nbsp; VAMED Healthcare Projects &nbsp;|&nbsp; HSE: Hendrik Silva</div>
+<header class="topo">
+  <button class="topo-menu" id="menuBtn" type="button" aria-label="Abrir menu" aria-controls="lado" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="topo-titulo">
+    <h1>HSE Dashboard · Hospital Militar Regional de Cabinda</h1>
+    <div class="sub">HMRC · N.º Obra: 12DC – DEI/SV/2021 · VAMED Healthcare Projects · HSE: Hendrik Silva</div>
   </div>
-  <div class="h-right">
-    <div class="month-toggle">
-      <button class="mbtn" onclick="setMonth('ago',this)">AGO 2025</button>
-      <button class="mbtn" onclick="setMonth('set',this)">SET 2025</button>
-      <button class="mbtn" onclick="setMonth('out',this)">OUT 2025</button>
-      <button class="mbtn" onclick="setMonth('nov',this)">NOV 2025</button>
-      <button class="mbtn" onclick="setMonth('dez',this)">DEZ 2025</button>
-      <button class="mbtn" onclick="setMonth('jan',this)">JAN 2026</button>
-      <button class="mbtn" onclick="setMonth('fev',this)">FEV 2026</button>
-      <button class="mbtn" onclick="setMonth('mar',this)">MAR 2026</button>
-      <button class="mbtn" onclick="setMonth('abr',this)">ABR 2026</button>
-      <button class="mbtn" onclick="setMonth('mai',this)">MAI 2026</button>
-      <button class="mbtn" onclick="setMonth('jun',this)">JUN 2026</button>
-      <button class="mbtn" onclick="setMonth('jul',this)">JUL 2026</button>
-      <button class="mbtn" onclick="setMonth('ago26',this)">AGO 2026</button>
-      <button class="mbtn" onclick="setMonth('set26',this)">SET 2026</button>
-      <button class="mbtn" onclick="setMonth('out26',this)">OUT 2026</button>
-      <button class="mbtn" onclick="setMonth('nov26',this)">NOV 2026</button>
-      <button class="mbtn active" onclick="setMonth('dez26',this)">DEZ 2026</button>
-    </div>
-    <div class="period-pill" id="period-pill">Ago 2025 → Dez 2026</div>
+  <label class="topo-mes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><select id="mesSelect" aria-label="Mês"></select></label>
+  <div class="header-actions">
     <div class="theme-toggle" aria-label="Modo de visualização" data-i18n-skip>
-      <button class="theme-btn" id="darkModeBtn" type="button" onclick="setTheme('dark')">Dark</button>
       <button class="theme-btn active" id="lightModeBtn" type="button" onclick="setTheme('light')">Normal</button>
+      <button class="theme-btn" id="darkModeBtn" type="button" onclick="setTheme('dark')">Dark</button>
     </div>
-    <div class="live-badge"><div class="live-dot"></div>HMRC</div>
-    <img class="marca" src="./vamed-wwh-logo.png" alt="VAMED + WWH">
   </div>
 </header>
 
 <div class="mes-aviso" id="mes-aviso"></div>
 
-<!-- KPI ROW -->
-<div class="kpi-row">
-  <div class="kcard violet" style="animation-delay:.05s">
-    <div class="klbl">Trabalhadores</div>
-    <div class="kval" id="kw">71</div>
-    <div class="kdelta flat" id="kwd">▼ vs Mar</div>
+<!-- VISÃO GERAL -->
+<section class="kpis" id="visao">
+  <article class="kpi" id="cAcidentes"><div class="label">Acidentes no mês</div><div class="value" id="kAcidentes">—</div><div class="nota" id="nAcidentes"></div><img src="./look/acidentes.webp" alt=""></article>
+  <article class="kpi" id="cChecklist"><div class="label">Checklist HSE</div><div class="value" id="kc">—</div><div class="nota" id="nChecklist"></div><div class="delta neutro" id="kcd"></div><img src="./look/checklist.webp" alt=""></article>
+  <article class="kpi" id="cAlcoolemia"><div class="label">Testes Alcoolemia</div><div class="value" id="kt">—</div><div class="nota"><span id="kp">—</span> <span>positivos</span></div><div class="delta neutro" id="kpd"></div><div class="delta neutro" id="ktd"></div><img src="./look/alcoolemia.webp" alt=""></article>
+  <article class="kpi" id="cFormacao"><div class="label">Formação Participantes</div><div class="value" id="kf">—</div><div class="nota" id="nFormacao"></div><div class="delta neutro" id="kfd"></div><img class="cheia" src="./look/formacao.webp" alt=""></article>
+</section>
+
+<section class="visao">
+  <div>
+    <article class="panel">
+      <div class="panel-head"><span>Efectivo e alcoolemia</span>
+        <select id="janela" aria-label="Período do gráfico"><option value="6">Últimos 6 meses</option><option value="12">Últimos 12 meses</option><option value="0">Todos os meses</option></select></div>
+      <div class="combo"><canvas id="comboChart" role="img" aria-label="Efectivo e alcoolemia por mês"></canvas></div>
+      <div class="legenda"><span><i></i><span>Trabalhadores</span></span><span><i class="linha"></i><span>Testes de alcoolemia</span></span></div>
+    </article>
+    <article class="panel cresce" id="checklist">
+      <div class="panel-head"><span>Checklist por capítulo</span></div>
+      <div class="caps" id="capitulos"></div>
+      <p class="caps-nota" id="capitulosNota"></p>
+    </article>
   </div>
-  <div class="kcard cyan" style="animation-delay:.10s">
-    <div class="klbl">Testes Alcoolemia</div>
-    <div class="kval" id="kt">77</div>
-    <div class="kdelta up" id="ktd">▲ vs Mar</div>
+  <div>
+    <article class="panel efectivo" id="efectivo">
+      <div class="panel-head"><span>Efectivo em obra</span></div>
+      <div class="ef-topo"><span class="delta neutro" id="kwd"></span></div>
+      <div class="ef-corpo" id="efectivoCorpo"></div>
+      <img src="./look/trabalhador.webp" alt="">
+    </article>
+    <article class="panel cresce">
+      <div class="panel-head"><span>Situações HSE do mês</span><a href="#situacoes">Ver detalhe</a></div>
+      <div id="situacoesCorpo"></div>
+    </article>
   </div>
-  <div class="kcard amber" style="animation-delay:.15s">
-    <div class="klbl">Checklist HSE</div>
-    <div class="kval" id="kc">96.23%</div>
-    <div class="kdelta up" id="kcd">▲ EXCELENTE</div>
-  </div>
-  <div class="kcard lime" style="animation-delay:.20s">
-    <div class="klbl">Formação Participantes</div>
-    <div class="kval" id="kf">982</div>
-    <div class="kdelta up" id="kfd">▲ vs Mar</div>
-  </div>
-  <div class="kcard blue" style="animation-delay:.25s">
-    <div class="klbl">Incid. Ambientais</div>
-    <div class="kval" id="ki">0</div>
-    <div class="kdelta up" id="kid">✓ Zero incidentes</div>
-  </div>
-  <div class="kcard pink" style="animation-delay:.30s">
-    <div class="klbl">Positivos Alcoolemia</div>
-    <div class="kval" id="kp">0</div>
-    <div class="kdelta up" id="kpd">✓ 100% Negativos</div>
-  </div>
-</div>
+</section>
+
+
+
 
 <!-- MAP + SITE CARD -->
-<div class="main-grid">
+<div class="main-grid" id="situacoes">
   <div class="map-card">
-    <div class="ch">
-      <div class="ctitle">
-        <div class="cdot" style="background:var(--violet);box-shadow:0 0 10px var(--violet)"></div>
-        Mapa de Angola — Hospital Militar Regional de Cabinda
-      </div>
-      <span style="font-size:10px;color:var(--muted);font-family:'JetBrains Mono',monospace">Clique no marcador para detalhes</span>
-    </div>
-    <div id="map"></div>
 
     <!-- HSE Issues — Jun 2026 -->
     <div class="topics-panel">
@@ -633,27 +612,6 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
   </div>
 
   <div class="site-panel">
-    <div class="scard cab">
-      <div class="sname">Hospital Militar Regional de Cabinda <span class="scode">HMRC</span></div>
-      <div class="smets">
-        <div class="smet">
-          <div class="smv" style="color:var(--violet)" id="sc-w">71</div>
-          <div class="sml">Trabalhadores</div>
-          <div class="smd flat" id="sc-wd">— Fase Ativa</div>
-        </div>
-        <div class="smet">
-          <div class="smv" style="color:var(--amber)" id="sc-ch">96.23%</div>
-          <div class="sml">Checklist</div>
-          <div class="smd up" id="sc-chd">▲ EXCELENTE</div>
-        </div>
-        <div class="smet">
-          <div class="smv" style="color:var(--lime)" id="sc-f">982</div>
-          <div class="sml">Formação</div>
-          <div class="smd flat" id="sc-fd">— Part.</div>
-        </div>
-      </div>
-    </div>
-
     <div class="month-breakdown">
       <div class="mb-title" id="mb-title">Detalhes — JUN 2026</div>
       <div class="mb-row"><span class="mb-label">Alcoolemia Testes</span><span class="mb-val" id="mb-t">77</span></div>
@@ -671,26 +629,30 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
       <div class="mb-row"><span class="mb-label">Gasóleo (L)</span><span class="mb-val" id="mb-gas">5.784</span></div>
       <div class="mb-row"><span class="mb-label">Electricidade (kWh)</span><span class="mb-val" id="mb-elec">1.982,4</span></div>
     </div>
+    <div class="chart-card">
+      <div class="ch"><div class="ctitle">Mapa de Angola — Hospital Militar Regional de Cabinda</div></div>
+      <div id="map"></div>
+    </div>
   </div>
 </div>
 
 <!-- CHARTS -->
-<div class="charts-row">
+<div class="charts-row" id="indicadores">
   <div class="chart-card">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 10px var(--violet)"></div>Trabalhadores — Ago 2025 → Dez 2026</div>
+      <div class="ctitle">Trabalhadores — Ago 2025 → Dez 2026</div>
     </div>
     <div class="chart-body"><canvas id="cW"></canvas></div>
   </div>
   <div class="chart-card">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--lime);box-shadow:0 0 10px var(--lime)"></div>Formação — Participantes (Mês)</div>
+      <div class="ctitle">Formação — Participantes (Mês)</div>
     </div>
     <div class="chart-body"><canvas id="cF"></canvas></div>
   </div>
   <div class="chart-card">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--cyan);box-shadow:0 0 10px var(--cyan)"></div>Alcoolemia — Testes vs Positivos</div>
+      <div class="ctitle">Alcoolemia — Testes vs Positivos</div>
     </div>
     <div class="chart-body"><canvas id="cA"></canvas></div>
   </div>
@@ -700,7 +662,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
 <div class="bot-row">
   <div class="tcard">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--amber);box-shadow:0 0 10px var(--amber)"></div>
+      <div class="ctitle">
         <span id="sst-title">Indicadores SST — Comparativo Mensal</span>
       </div>
     </div>
@@ -716,9 +678,9 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
       <tbody id="sst-tbody"></tbody>
     </table>
   </div>
-  <div class="tcard">
+  <div class="tcard" id="ambiente">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--orange);box-shadow:0 0 10px var(--orange)"></div>
+      <div class="ctitle">
         <span id="amb-title">Consumos Ambientais — Dezembro 2026 (Verificado)</span>
       </div>
     </div>
@@ -761,20 +723,11 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
 <!-- Workforce Grid -->
 <div class="wf-grid">
 
-  <!-- Donut chart -->
-  <div class="wf-donut-card">
-    <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 8px var(--violet)"></div><span>Efetivos por Empresa · <span id="donut-mes">Dez 2026</span></span></div>
-      <div style="font-size:9px;font-family:'JetBrains Mono',monospace;color:var(--muted)" id="donut-total">11 total</div>
-    </div>
-    <div class="wf-donut-body"><canvas id="cDonut"></canvas></div>
-  </div>
-
   <!-- Calendar heatmap — Junho 2026 -->
-  <div class="wf-cal-card">
+  <div class="wf-cal-card" id="calendario">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 8px var(--violet)"></div>Presença & Verificações HSE</div>
-      <div style="font-size:9px;font-family:'JetBrains Mono',monospace;color:var(--muted)" id="cal-mes">Jul 2026</div>
+      <div class="ctitle">Presença & Verificações HSE</div>
+      <div style="font-size:9px;font-family:'Roboto, Arial, sans-serif',monospace;color:var(--muted)" id="cal-mes">Jul 2026</div>
     </div>
     <div class="wf-cal-inner">
       <div class="cal-grid-header">
@@ -802,7 +755,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
   <!-- Company breakdown table -->
   <div class="wf-table-card tcard">
     <div class="ch">
-      <div class="ctitle"><div class="cdot" style="background:var(--violet);box-shadow:0 0 8px var(--violet)"></div><span>Detalhe por Empresa · <span id="emp-mes">Dez 2026</span></span></div>
+      <div class="ctitle"><span>Detalhe por Empresa · <span id="emp-mes">Dez 2026</span></span></div>
     </div>
     <table>
       <thead>
@@ -826,7 +779,7 @@ body.theme-light .hp-banner .hp-sub{color:rgba(255,255,255,.76);}
   --hp-bg:rgba(255,255,255,.02);--hp-card-bg:rgba(255,255,255,.03);
   --hp-card-border:rgba(255,255,255,.10);--hp-banner-bg:linear-gradient(135deg,#070C1A,#0A1530);
   --hp-eyebrow:#FFD000;--hp-text:#fff;--hp-muted:#6B7694;--hp-accent:#00F5FF;--hp-accent-soft:rgba(0,245,255,.10);
-  --hp-mono:'JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace;
+  --hp-mono:'Roboto','Fira Code',ui-monospace,Menlo,Consolas,monospace;
   background:var(--hp-bg);border-radius:18px;border:1px solid var(--hp-card-border);
   padding:22px;margin:18px 0;color:var(--hp-text);font-family:var(--hp-mono);
 }
@@ -1001,7 +954,7 @@ body.theme-light .hse-plano .hp-mini-date{color:#166534!important;background:rgb
         </div>
       </section>
     </div>
-    <article class="hp-licencas">
+    <article class="hp-licencas" id="licencas">
       <header class="hp-licencas-head">
         <div class="hp-licencas-icon" aria-hidden="true">📑</div>
         <div><h3>Licenças</h3><p>9 licenças · OneDrive · 6.8 HSE Management on Site</p></div>
@@ -1023,7 +976,7 @@ body.theme-light .hse-plano .hp-mini-date{color:#166534!important;background:rgb
         <span class="hp-leg-item"><span class="hp-leg-dot" style="background:#FF2D55"></span>Crítica / expirada (&lt;30d)</span>
       </footer>
     </article>
-    <article class="hp-docs" id="docsSection">
+    <article class="hp-docs" id="documentos" id="docsSection">
       <header class="hp-docs-head">
         <div>
           <span class="hp-docs-kicker">Documentação HSE — Cabinda</span>
@@ -1145,7 +1098,7 @@ body.theme-light .hse-plano .hp-mini-date{color:#166534!important;background:rgb
   <span style="color:var(--violet);font-weight:700;text-shadow:0 0 12px var(--violet)" id="footer-status"></span>
 </footer>
 
-</div><!-- /wrap -->
+</div><!-- /page -->
 
 <script>
 /* ══ DATA ══
@@ -1224,6 +1177,22 @@ const DATA = {
           tac:2995, pac:13, pacPct:0.43, accAc:1, dp:0, ifq:1.26, ig:0.00, fa:1},
 };
 
+/* Checklist mensal por capítulo: itens [conformes, aplicáveis] pela ordem de CAPITULOS.
+   Fonte: folha "HSE Checklist" dos ficheiros publicados do RM030, RM031 e RM035 a RM039 (itens NA excluídos).
+   Global do RM = (conformes − não conformes) / aplicáveis, ex.: Dez 100/106 = 94,34%.
+   Mês novo: acrescentar aqui também. */
+const CAPITULOS = [['Documentação','checklist'],['Plano de imagem','imagem'],['Estaleiro','estaleiro'],['Emergência','emergencia'],
+  ['Inspecções','inspeccoes'],['Instalações sociais','sociais'],['Frentes de obra','frentes'],['Ambiente','ambiente']];
+const CHECKLIST_CAPITULOS = {
+  mar: [[29,30],[4,5],[23,23],[11,11],[6,6],[9,9],[8,8],[14,14]],
+  abr: [[29,30],[4,5],[23,23],[11,11],[6,6],[9,9],[8,8],[14,14]],
+  ago26: [[29,30],[4,5],[23,23],[11,11],[6,6],[9,9],[8,8],[14,14]],
+  set26: [[29,30],[4,5],[23,23],[11,11],[6,6],[9,9],[8,8],[14,14]],
+  out26: [[30,30],[4,5],[23,23],[11,11],[6,6],[9,9],[8,8],[14,14]],
+  nov26: [[29,30],[4,5],[23,23],[11,11],[6,6],[9,9],[8,8],[14,14]],
+  dez26: [[28,30],[4,5],[23,23],[11,11],[6,6],[9,9],[8,8],[14,14]],
+};
+
 const LATEST = 'dez26';
 let currMonth = LATEST;
 
@@ -1248,6 +1217,7 @@ function setMonth(m,btn){
   document.querySelectorAll('.mbtn').forEach(b=>b.classList.remove('active'));
   if(btn) btn.classList.add('active');
   renderKPIs(); renderSSTTable(); renderMes();
+  if(window.renderVisao) window.renderVisao(m);
 }
 
 function renderKPIs(){
@@ -1255,7 +1225,6 @@ function renderKPIs(){
   const p=prevMonth(currMonth);
   const pd=p?DATA[p]:null;
 
-  document.getElementById('kw').textContent=fmt(d.w);
   document.getElementById('kwd').innerHTML=pd?delta(d.w,pd.w,false)+' vs '+M_ABR[p]:'<span class="flat">Início</span>';
   document.getElementById('kt').textContent=fmt(d.t);
   document.getElementById('ktd').innerHTML=pd?delta(d.t,pd.t,false)+' vs '+M_ABR[p]:'';
@@ -1263,19 +1232,9 @@ function renderKPIs(){
   document.getElementById('kcd').innerHTML=pd?delta(d.ch,pd.ch,true)+' vs '+M_ABR[p]:`<span class="up">▲ EXCELENTE</span>`;
   document.getElementById('kf').textContent=fmt(d.f);
   document.getElementById('kfd').innerHTML=pd?delta(d.f,pd.f,false)+' vs '+M_ABR[p]:'';
-  document.getElementById('ki').textContent=fmt(d.i);
-  document.getElementById('kid').innerHTML=d.i==null?'<span class="flat">—</span>':d.i===0?'<span class="up">✓ Zero incidentes</span>':`<span class="dn">▲ ${d.i}</span>`;
   document.getElementById('kp').textContent=fmt(d.p);
   document.getElementById('kpd').innerHTML=d.p==null?'<span class="flat">—</span>':d.t===0?'<span class="flat">Sem testes no mês</span>':d.p===0?'<span class="up">✓ 100% Negativos</span>':`<span class="dn">▲ ${d.p} positivo(s)</span>`;
 
-  document.getElementById('sc-w').textContent=fmt(d.w);
-  document.getElementById('sc-ch').textContent=pf(d.ch);
-  document.getElementById('sc-f').textContent=fmt(d.f);
-  if(pd){
-    document.getElementById('sc-wd').innerHTML=delta(d.w,pd.w,false);
-    document.getElementById('sc-chd').innerHTML=delta(d.ch,pd.ch,true);
-    document.getElementById('sc-fd').innerHTML=delta(d.f,pd.f,false);
-  }
 
   document.getElementById('mb-title').textContent='Detalhes — '+M_LABEL[currMonth];
   document.getElementById('mb-t').textContent=fmt(d.t);
@@ -1704,7 +1663,6 @@ function renderMes(){
   const esc = t => String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 
   const set = (id, txt) => { const e = document.getElementById(id); if (e) e.textContent = txt; };
-  set('period-pill', 'Ago 2025 → ' + rot);
   set('topics-title', 'Situações HSE Identificadas · ' + rot);
   set('wf-div-label', '⬡  ESTALEIRO · FORÇA DE TRABALHO · ' + M_LABEL[m]);
   set('klbl-efet', 'Total Efetivos (' + rot + ')');
@@ -1718,7 +1676,6 @@ function renderMes(){
   set('kv-chk', pf(d.ch));
   set('kd-chk', d.ch == null ? 'Por integrar · ' + rot : '▲ EXCELENTE · ' + rot);
   set('amb-title', 'Consumos Ambientais — ' + M_FULL[M_IDX[m]] + ' ' + M_YEAR[m] + (d.partial ? ' (por integrar)' : ' (Verificado)'));
-  set('donut-mes', rot);
   renderCalendar(m);
 
   const lista = document.getElementById('topics-list');
@@ -1746,25 +1703,18 @@ function renderMes(){
     const total = det.empresas.reduce(function(a,e){ return a + e[2]; }, 0);
     set('kv-efet', nfmt(total || d.w));
     set('kd-efet', det.empresas.length ? det.empresas.length + ' empresas / subcontratadas' : 'Efectivo médio · distribuição por empresa por integrar');
-    set('donut-total', (total || d.w) + ' total');
     const eb = document.getElementById('emp-body');
     if (eb) {
       eb.innerHTML = (det.empresas.length ? '' : '<tr><td colspan="4" style="color:var(--muted)">Distribuição por empresa no relatório ' + (d.partial || '') + ' (por integrar)</td></tr>') + det.empresas.map(function(e){
-        return '<tr><td style="font-weight:700;color:rgba(' + e[3] + ',.9)">' + esc(e[0]) + '</td>' +
+        return '<tr><td style="font-weight:700;color:var(--txt)">' + esc(e[0]) + '</td>' +
           '<td style="color:var(--muted)">' + esc(e[1]) + '</td>' +
           '<td style="text-align:right;color:var(--txt);font-weight:700">' + e[2] + '</td>' +
           '<td style="text-align:right;color:var(--muted)">' + (total ? (e[2]/total*100).toFixed(1) : '0,0') + '%</td></tr>';
       }).join('') +
       '<tr style="background:rgba(191,95,255,.04)">' +
-      '<td colspan="2" style="font-weight:800;color:var(--violet);font-family:\'JetBrains Mono\',monospace;font-size:10px;letter-spacing:.5px">TOTAL</td>' +
+      '<td colspan="2" style="font-weight:800;color:var(--violet);font-family:\'Roboto\',monospace;font-size:10px;letter-spacing:.5px">TOTAL</td>' +
       '<td style="text-align:right;font-weight:800;color:var(--violet);font-size:14px">' + total + '</td>' +
       '<td style="text-align:right"><span class="badge" style="background:rgba(191,95,255,.15);color:var(--violet);border:1px solid rgba(191,95,255,.35)">100%</span></td></tr>';
-    }
-    if (window.donutChart) {
-      window.donutChart.data.labels = det.empresas.map(function(e){ return e[0]; });
-      window.donutChart.data.datasets[0].data = det.empresas.map(function(e){ return e[2]; });
-      window.donutChart.data.datasets[0].backgroundColor = det.empresas.map(function(e){ return 'rgba(' + e[3] + ',.75)'; });
-      window.donutChart.update();
     }
 
     const maxR = Math.max.apply(null, [1].concat(det.residuos.map(function(r){ return r[1]; })));
@@ -1853,34 +1803,24 @@ const ALLF=MONTHS.map(m=>DATA[m].f);
 const ALLT=MONTHS.map(m=>DATA[m].t);
 const ALLP=MONTHS.map(m=>DATA[m].p);
 
-const baseOpts={responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:'#6B7694',font:{size:9,family:'JetBrains Mono'}},grid:{color:'rgba(255,255,255,.04)'}},y:{ticks:{color:'#6B7694',font:{size:9,family:'JetBrains Mono'}},grid:{color:'rgba(255,255,255,.06)'},beginAtZero:true}}};
+const baseOpts={responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:'#7a84a0',font:{size:11,family:'Roboto, Arial, sans-serif'}},grid:{display:false}},y:{ticks:{color:'#7a84a0',font:{size:11,family:'Roboto, Arial, sans-serif'}},grid:{color:'rgba(122,132,160,.22)'},beginAtZero:true}}};
 
 function grad(ctx,c){const g=ctx.createLinearGradient(0,0,0,200);g.addColorStop(0,c+'55');g.addColorStop(1,c+'00');return g;}
 
 /* Workers */
 const ctxW=document.getElementById('cW').getContext('2d');
-new Chart(ctxW,{type:'line',data:{labels:LABELS,datasets:[{data:ALLW,borderColor:'#BF5FFF',borderWidth:2.5,backgroundColor:grad(ctxW,'#BF5FFF'),fill:true,pointBackgroundColor:'#BF5FFF',pointRadius:5,tension:.35}]},options:{...baseOpts}});
+new Chart(ctxW,{type:'line',data:{labels:LABELS,datasets:[{data:ALLW,borderColor:'#2A9BD4',borderWidth:2,backgroundColor:grad(ctxW,'#2A9BD4'),fill:true,pointBackgroundColor:'#2A9BD4',pointRadius:4,tension:.35}]},options:{...baseOpts}});
 
 /* Training */
 const ctxF=document.getElementById('cF').getContext('2d');
-new Chart(ctxF,{type:'bar',data:{labels:LABELS,datasets:[{data:ALLF,backgroundColor:'rgba(57,255,20,.45)',borderColor:'#39FF14',borderWidth:1.5,borderRadius:6}]},options:{...baseOpts}});
+new Chart(ctxF,{type:'bar',data:{labels:LABELS,datasets:[{data:ALLF,backgroundColor:'#2A9BD4',borderRadius:4}]},options:{...baseOpts}});
 
 /* Alcoolemia */
 const ctxA=document.getElementById('cA').getContext('2d');
 new Chart(ctxA,{type:'bar',data:{labels:LABELS,datasets:[
-  {label:'Testes',data:ALLT,backgroundColor:'rgba(0,245,255,.35)',borderColor:'#00F5FF',borderWidth:1.5,borderRadius:6},
-  {label:'Positivos',data:ALLP,backgroundColor:'rgba(255,45,85,.6)',borderColor:'#FF2D55',borderWidth:1.5,borderRadius:6}
-]},options:{...baseOpts,plugins:{legend:{display:true,labels:{color:'#6B7694',font:{size:9,family:'JetBrains Mono'}}}}}});
-
-/* ══ DONUT ══ */
-window.donutChart = new Chart(document.getElementById('cDonut').getContext('2d'),{
-  type:'doughnut',
-  data:{
-    labels:['VAMED','Mota-Engil','Confrasilvas','Protector','Afrilim'],
-    datasets:[{data:[8,41,15,6,1],backgroundColor:['rgba(0,245,255,.6)','rgba(255,107,0,.65)','rgba(57,255,20,.6)','rgba(255,208,0,.6)','rgba(255,45,120,.6)'],borderColor:['#00F5FF','#FF6B00','#39FF14','#FFD000','#FF2D78'],borderWidth:2,hoverOffset:6}]
-  },
-  options:{responsive:true,maintainAspectRatio:false,cutout:'60%',plugins:{legend:{display:true,position:'bottom',labels:{color:'#6B7694',font:{size:9,family:'JetBrains Mono'},padding:10}}}}
-});
+  {label:'Testes',data:ALLT,backgroundColor:'#2A9BD4',borderRadius:4},
+  {label:'Positivos',data:ALLP,backgroundColor:'#F4511E',borderRadius:4}
+]},options:{...baseOpts,plugins:{legend:{display:true,labels:{color:'#7a84a0',font:{size:11,family:'Roboto, Arial, sans-serif'}}}}}});
 
 /* ══ CALENDÁRIO — mês seleccionado ══
    Não há percentagens de presença diária nos pacotes mensais: dias úteis,
@@ -1971,17 +1911,17 @@ function setTheme(mode){
 }
 map.setView([-5.5487,12.1948],8);
 
-const icon=L.divIcon({className:'',html:`<div style="width:22px;height:22px;border-radius:50%;background:#BF5FFF;border:2.5px solid #fff;box-shadow:0 0 20px #BF5FFF,0 0 40px rgba(191,95,255,.5);animation:pulse 1.4s infinite;"></div>`,iconSize:[22,22],iconAnchor:[11,11]});
+const icon=L.divIcon({className:'',html:`<div style="width:22px;height:22px;border-radius:50%;background:#F4511E;border:2.5px solid #fff;box-shadow:0 0 20px rgba(24,24,66,.5);animation:pulse 1.4s infinite;"></div>`,iconSize:[22,22],iconAnchor:[11,11]});
 
 const popup=`
 <div style="padding:4px;">
   <div class="ptitle">🏥 HMRC — Hospital Militar de Cabinda</div>
-  <div style="font-size:10px;color:#6B7694;font-family:'JetBrains Mono',monospace;margin-bottom:12px;">Cabinda · Angola &nbsp;|&nbsp; 12DC-DEI/SV/2021</div>
+  <div style="font-size:10px;color:#6B7694;font-family:'Roboto, Arial, sans-serif',monospace;margin-bottom:12px;">Cabinda · Angola &nbsp;|&nbsp; 12DC-DEI/SV/2021</div>
   <div class="pgrid">
-    <div class="pkpi"><div class="pkv" style="color:#BF5FFF">${fmt(DATA[LATEST].w)}</div><div class="pkl">Trabalhadores · ${M_TITLE(LATEST)}</div></div>
-    <div class="pkpi"><div class="pkv" style="color:#FFD000">${pf(DATA[LATEST].ch)}</div><div class="pkl">Checklist</div></div>
-    <div class="pkpi"><div class="pkv" style="color:#00FF9F">${fmt(DATA[LATEST].acc)}</div><div class="pkl">Acidentes</div></div>
-    <div class="pkpi"><div class="pkv" style="color:#00F5FF">${fmt(DATA[LATEST].t-DATA[LATEST].p)}</div><div class="pkl">Alc. Neg.</div></div>
+    <div class="pkpi"><div class="pkv">${fmt(DATA[LATEST].w)}</div><div class="pkl">Trabalhadores · ${M_TITLE(LATEST)}</div></div>
+    <div class="pkpi"><div class="pkv">${pf(DATA[LATEST].ch)}</div><div class="pkl">Checklist</div></div>
+    <div class="pkpi"><div class="pkv">${fmt(DATA[LATEST].acc)}</div><div class="pkl">Acidentes</div></div>
+    <div class="pkpi"><div class="pkv">${fmt(DATA[LATEST].t-DATA[LATEST].p)}</div><div class="pkl">Alc. Neg.</div></div>
   </div>
 </div>`;
 
@@ -2691,6 +2631,11 @@ renderMes();
 })();
 </script>
 <script defer src="./licencas-dashboard.js"></script>
+<script>
+/* Séries do gráfico da visão geral, usadas por look.js. */
+const LOOK = {barra:'w', linha:'t', barraNome:['Trabalhadores','Workers'], linhaNome:['Testes de alcoolemia','Alcohol tests'], eixo:MONTHS};
+</script>
+<script src="./look.js"></script>
 <script src="./i18n.js"></script>
 </body>
 </html>
